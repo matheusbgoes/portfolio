@@ -11,14 +11,14 @@
     <meta property="og:url" content="https://github.com/matheusbgoes">
     <meta property="og:title" content="Matheus Barbosa Góes | Software Developer">
     <meta property="og:description" content="Desenvolvedor Full Stack focado em Engenharia de Software, Automação com Python e Inteligência de Dados.">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600&h=600">
+    <meta property="og:image" content="Foto.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://github.com/matheusbgoes">
     <meta property="twitter:title" content="Matheus Barbosa Góes | Software Developer">
     <meta property="twitter:description" content="Desenvolvedor Full Stack focado em Engenharia de Software, Automação com Python e Inteligência de Dados.">
-    <meta property="twitter:image" content="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600&h=600">
+    <meta property="twitter:image" content="Foto.jpg">
 
     <!-- Tailwind CSS v4 CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -136,29 +136,13 @@
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-7 flex flex-col md:flex-row gap-8 items-center md:items-start text-center md:text-left">
-                    <!-- Profile Photo Block with Interactive Upload -->
+                    <!-- Profile Photo Block -->
                     <div class="relative group shrink-0 select-none">
                         <div class="absolute -inset-1.5 bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 rounded-2xl blur-md opacity-25 group-hover:opacity-60 transition duration-500 animate-pulse"></div>
-                        <div class="relative h-44 w-44 rounded-2xl border border-zinc-800 bg-zinc-950 overflow-hidden cursor-pointer shadow-[0_4px_30px_rgba(0,0,0,0.5)] flex items-center justify-center group/img">
-                            <!-- Photo or Placeholder -->
-                            <img id="profile-img" 
-                                 src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300&h=300" 
-                                 alt="Matheus Barbosa Góes" 
-                                 class="h-full w-full object-cover transition-transform duration-500 group-hover/img:scale-105" 
-                                 referrerpolicy="no-referrer">
-                            <!-- Overlay upload prompt -->
-                            <div class="absolute inset-0 bg-black/70 opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-2 text-xs font-mono">
-                                <i data-lucide="sparkles" class="w-5 h-5 text-emerald-400 mb-1 animate-bounce"></i>
-                                <span class="text-zinc-100 text-[10px] font-bold uppercase tracking-wider" data-i18n="pfp_change">Trocar Foto</span>
-                                <span class="text-zinc-500 text-[8px] mt-0.5" data-i18n="hero_photo_click">(Clique para enviar)</span>
-                            </div>
-                            <!-- Hidden file input -->
-                            <input type="file" id="profile-upload" accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer" title="Selecione sua foto">
+                        <div class="relative h-44 w-44 rounded-2xl border border-zinc-800 bg-zinc-950 overflow-hidden shadow-[0_4px_30px_rgba(0,0,0,0.5)] flex items-center justify-center">
+                            <!-- Photo -->
+                            <img id="profile-img" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAIBAQEBAQIBAQECAgICAgQDAgICAgUEBAMEBgUGBgYFBgYGBwkIBgcJBwYGCAsICQoKCgoKBggLDAsKDAkKCgr/2wBDAQICAgICAgUDAwUKBwYHCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgr/wAARCADIAKADASEAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanYzeHl6goOEhYaHiImKkpOUlZaXmJmqqGqd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oAMBAAIRAxEAAAD+ZaT71Pj++K7TSIpPvitA6g/jSgXUPiGkF1D4hpXUHiGgXUPiH98U6T71FOPvCgBy/ep9aRFIWlxS0mMWgDApaXmFpXWAnMLXIDmko5By68AsUAtOkoA6j/ep0feFFOP3RQA5fvVIK0TqD+NA7qDxDSguYfENILmHxFSi6g8QUAuofEKOUn3hSjrRSpN9mUArS7r7p/fFKAWl3XmFAOpA6eYUpf8AcFOkr3ZQBy066gDpCUtA6/p66B99SgFoU69f3DQAdfUIcwtSAtS+ZQAdaAnWnb6uAAdSAtTv0+7XIK0feFO6X3XIDmEpff0C969w9SAtLu6E96UdYB1p3Wl7pQC96X3S+Z98UdIAVp++uYUBK990AnNLQPeFO6/p/fFFAAdb1C98UBKXff3SkgHSl99KAdIAVpUtSAdaAdetL/vmgHWnf6D96kBaVOuugXUPvCgpXS+6UoHL3XIDmF96dAOpQ607/YVf+7QC9094B0pe9UAdetW9YUdIKUvqUAtLv6+YUBK96UdIAVpedcA60BL3SgHWpefUoBff3ClG6gHWndfvfep0v3qP3RSgdaKUnXgDlAOtdL98UfepG6C9KeYoXoKceAKKceAKceAKUeAKKcenAKceAKUceAKUeAKKceAd8vukv3gKOvVUnuF7pS77++K7SgHWgfepQOtA61b1C96UDvXSPuoB0rpeg7pedUAdetKAdetIAdaV/3xQAdaV++KAfel3SgdaKceAUTrQCnHgCnHpS96AdKAdfepAC1KOunffFFA60/pQA63ulAdO/Wnf6hDqXIDrTulLsTpeYUBKfT9wUAnWhvXgCgpW9SgADvTvXqE7++KR0H0/cP319SgHWgHWnf7CgHWgHWpfUoAArTvUgO/WnDqAdfepAC1L3WgJSl94UgBaXffNIB1pXSPvUgHeupAFrp/fSgfepG6Bff3QpQA6+ZQCUpfvUpSgdaUdbelIB0o6WerelIB0o6Wt9/b1pU+9XfegXvR1vUdI6U6X3pQDpTpf/9k=" alt="Matheus Barbosa Góes" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105">
                         </div>
-                        <!-- Discrete Reset Button -->
-                        <button id="reset-profile-btn" class="absolute -top-2 -right-2 h-7 w-7 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-red-500/40 text-zinc-400 hover:text-red-400 flex items-center justify-center transition-all duration-300 shadow-xl z-20 hover:scale-110 hidden" title="Restaurar foto original">
-                            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
-                        </button>
                     </div>
 
                     <!-- Right Block content -->
@@ -349,7 +333,7 @@
             <div class="space-y-12">
                 
                 <!-- Project Node 1: Vantage ERP -->
-                <div class="project-card bg-zinc-950/20 border border-zinc-900/80 rounded-2xl overflow-hidden hover:border-emerald-500/20 transition-all duration-550" data-category="backend">
+                <div class="project-card bg-zinc-950/20 border border-zinc-900/80 rounded-2xl overflow-hidden hover:border-emerald-500/20 transition-all duration-500" data-category="backend">
                     <div class="grid grid-cols-1 lg:grid-cols-12">
                         
                         <!-- Left Block: Details -->
@@ -423,7 +407,7 @@
 
 
                 <!-- Project Node 2: AI Virtual Assistant -->
-                <div class="project-card bg-zinc-950/20 border border-zinc-900/80 rounded-2xl overflow-hidden hover:border-cyan-500/20 transition-all duration-550" data-category="ia">
+                <div class="project-card bg-zinc-950/20 border border-zinc-900/80 rounded-2xl overflow-hidden hover:border-cyan-500/20 transition-all duration-500" data-category="ia">
                     <div class="grid grid-cols-1 lg:grid-cols-12">
                         
                         <!-- Left Block: Details -->
@@ -497,7 +481,7 @@
         <!-- TRAJECTORY SECTION (EXPERIENCE & EDUCATION) -->
         <section id="experiencia" class="py-20 border-b border-zinc-900/50">
             <div class="text-center md:text-left mb-16">
-                <span class="font-mono text-emerald-400 text-xs tracking-widest block mb-1" data-i18n="exp_tag">// TRAJETÓRIA REAL</span>
+                <span class="font-mono text-emerald-400 text-xs tracking-widest block mb-2" data-i18n="exp_tag">// TRAJETÓRIA REAL</span>
                 <h2 class="text-3xl font-bold tracking-tight text-white" data-i18n="exp_title">Experiência & Formação</h2>
             </div>
 
@@ -551,42 +535,16 @@
                         <p class="text-zinc-400 text-sm">UNINTER Centro Universitário Internacional</p>
                         
                         <div class="flex items-center justify-between text-xs font-mono text-zinc-500 mb-6 pb-4 border-b border-zinc-900/60 mt-3">
-                            <span data-i18n="edu_completion">Previsão de Conclusão: 2027</span>
-                            <span>EAD - Recife, PE</span>
+                            <span data-i18n="edu_completion">Previsão: Dezembro 2026</span>
+                            <span class="text-emerald-400 font-bold" data-i18n="edu_score">GPA: 9.78 / 10</span>
                         </div>
 
-                        <!-- Excellence GPA Box -->
-                        <div class="p-4 rounded-lg bg-emerald-500/5 border border-emerald-500/20 text-center relative overflow-hidden">
-                            <span class="text-[10px] font-mono tracking-widest text-emerald-400 block mb-1 uppercase" data-i18n="edu_gpa_tag">// Média Global de Excelência Acadêmica</span>
-                            <div class="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400 font-mono tracking-tighter">
-                                9.78 <span class="text-zinc-500 text-lg font-normal">/ 10.0</span>
-                            </div>
-                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed" data-i18n="edu_gpa_desc">
-                                Graduação Tecnológica em Análise e Desenvolvimento de Sistemas. Previsão: 2027. Média Global de Excelência Acadêmica: 9.78 / 10.0.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Core highlights bullets list -->
-                    <div class="space-y-4">
-                        <h4 class="text-xs font-mono text-zinc-400 uppercase tracking-widest" data-i18n="edu_qual_title">// QUALIFICAÇÕES-CHAVE</h4>
-                        
-                        <div class="space-y-3 font-mono text-xs">
-                            <div class="flex items-center gap-2 text-zinc-300">
-                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-                                <span data-i18n="edu_qual1">Automação com Python, SQL e ETL de alta performance</span>
-                            </div>
-                            <div class="flex items-center gap-2 text-zinc-300">
-                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-                                <span data-i18n="edu_qual2">Modelagem de API REST robustas com Java / Spring Boot</span>
-                            </div>
-                            <div class="flex items-center gap-2 text-zinc-300">
-                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-                                <span data-i18n="edu_qual3">Expertise na integração do SDK Google AI Studio e Prompts</span>
-                            </div>
-                            <div class="flex items-center gap-2 text-zinc-300">
-                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-                                <span data-i18n="edu_qual4">Bilinguismo técnico fluido (Português & Inglês Fluente)</span>
+                        <!-- Specialized block badge for academia -->
+                        <div class="flex gap-2.5 items-start text-xs font-mono text-zinc-400 bg-zinc-950/80 p-3 rounded-lg border border-zinc-900">
+                            <i data-lucide="award" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                            <div>
+                                <span class="text-zinc-300 font-bold uppercase text-[10px]" data-i18n="edu_honors_title">Destaque Acadêmico</span>
+                                <p class="text-zinc-500 mt-0.5 leading-relaxed text-[10px]" data-i18n="edu_honors_desc">Notas máximas obtidas consecutivamente nas disciplinas de Programação, Estrutura de Dados e Engenharia de Software.</p>
                             </div>
                         </div>
                     </div>
@@ -596,48 +554,65 @@
         </section>
 
 
-        <!-- CERTIFICATIONS SECTION -->
+        <!-- PROFESSIONAL CERTIFICATIONS SECTION (GRID LAYOUT) -->
         <section id="certificacoes" class="py-20 border-b border-zinc-900/50">
-            <div class="text-center md:text-left mb-12">
-                <span class="font-mono text-emerald-400 text-xs tracking-widest block mb-2 uppercase" data-i18n="certs_tag">// CAPACITAÇÕES EXCEPCIONAIS</span>
-                <h2 class="text-2xl font-bold tracking-tight text-white" data-i18n="certs_title">Certificações de Engenharia</h2>
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                <div>
+                    <span class="font-mono text-emerald-400 text-xs tracking-widest block mb-2" data-i18n="certs_tag">// CREDENCIAIS ADQUIRIDAS</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-white" data-i18n="certs_title">Certificações de Mercado</h2>
+                </div>
+                <p class="text-zinc-400 text-sm max-w-sm mt-4 md:mt-0 leading-relaxed font-mono" data-i18n="certs_desc">
+                    Mapeamento de titulações e capacitações de tecnologia emitidas por instituições influentes do ecossistema.
+                </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 
-                <!-- Cert 1 -->
-                <div class="p-5 rounded-xl border border-zinc-900 bg-zinc-950/20 hover:border-emerald-500/20 transition-all duration-300 flex gap-4 items-start">
-                    <div class="h-9 w-9 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0">
-                        <i data-lucide="award" class="w-5 h-5"></i>
-                    </div>
+                <!-- Cert 1: AWS Cloud Essentials -->
+                <div class="bg-zinc-950/40 border border-zinc-900/80 hover:border-emerald-500/20 p-6 rounded-xl transition-all duration-300 flex flex-col justify-between group">
                     <div>
-                        <span class="font-mono text-[9px] text-zinc-500 uppercase tracking-wider block mb-1">GOOGLE & COURSERA (2026)</span>
-                        <h4 class="text-sm font-bold text-white mb-1 leading-tight" data-i18n="cert1_title">Certificado Profissional Google AI</h4>
-                        <p class="text-[11px] text-zinc-400 font-mono" data-i18n="cert1_desc">IA Generativa, Ajuste de Modelos, APIs Gemini, pipelines de PLN</p>
+                        <div class="flex items-center justify-between gap-4 mb-4">
+                            <span class="px-2 py-0.5 rounded text-[9px] font-mono bg-emerald-500/5 border border-emerald-500/10 text-emerald-400 font-bold" data-i18n="certs_c1_issuer">AWS</span>
+                            <span class="text-[10px] font-mono text-zinc-500">2026</span>
+                        </div>
+                        <h4 class="text-base font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors" data-i18n="certs_c1_title">AWS Cloud Essentials</h4>
+                        <p class="text-zinc-400 text-xs leading-relaxed font-mono" data-i18n="certs_c1_desc">Conhecimentos fundamentais de serviços em nuvem, segurança, arquitetura web escalável e faturamento AWS.</p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-zinc-900/60 flex justify-between items-center text-[11px] font-mono text-zinc-500">
+                        <span data-i18n="certs_completed">Concluída</span>
+                        <span class="text-emerald-500/80 font-bold uppercase text-[9px]" data-i18n="certs_id">ID: aws-ess-b12</span>
                     </div>
                 </div>
 
-                <!-- Cert 2 -->
-                <div class="p-5 rounded-xl border border-zinc-900 bg-zinc-950/20 hover:border-cyan-500/20 transition-all duration-300 flex gap-4 items-start">
-                    <div class="h-9 w-9 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 shrink-0">
-                        <i data-lucide="award" class="w-5 h-5"></i>
-                    </div>
+                <!-- Cert 2: Oracle Java Certified SE -->
+                <div class="bg-zinc-950/40 border border-zinc-900/80 hover:border-emerald-500/20 p-6 rounded-xl transition-all duration-300 flex flex-col justify-between group">
                     <div>
-                        <span class="font-mono text-[9px] text-zinc-500 uppercase tracking-wider block mb-1">ANTHROPIC PLATFORM (2026)</span>
-                        <h4 class="text-sm font-bold text-white mb-1 leading-tight" data-i18n="cert2_title">Currículo Completo (18 cursos)</h4>
-                        <p class="text-[11px] text-zinc-400 font-mono" data-i18n="cert2_desc">API Claude, MCP, Claude Code, Fluência em IA, Bedrock</p>
+                        <div class="flex items-center justify-between gap-4 mb-4">
+                            <span class="px-2 py-0.5 rounded text-[9px] font-mono bg-emerald-500/5 border border-emerald-500/10 text-emerald-400 font-bold" data-i18n="certs_c2_issuer">ALURA / ORACLE</span>
+                            <span class="text-[10px] font-mono text-zinc-500">2026</span>
+                        </div>
+                        <h4 class="text-base font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors" data-i18n="certs_c2_title">Java SE: Orientação a Objetos</h4>
+                        <p class="text-zinc-400 text-xs leading-relaxed font-mono" data-i18n="certs_c2_desc">Domínio aprofundado do paradigma OOP, controle de loops, herança, polimorfismo, interfaces e tratamento de exceções com Java.</p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-zinc-900/60 flex justify-between items-center text-[11px] font-mono text-zinc-500">
+                        <span data-i18n="certs_completed">Concluída</span>
+                        <span class="text-emerald-500/80 font-bold uppercase text-[9px]" data-i18n="certs_id">ID: java-oo-442</span>
                     </div>
                 </div>
 
-                <!-- Cert 3 -->
-                <div class="p-5 rounded-xl border border-zinc-900 bg-zinc-950/20 hover:border-emerald-500/20 transition-all duration-300 flex gap-4 items-start">
-                    <div class="h-9 w-9 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0">
-                        <i data-lucide="award" class="w-5 h-5"></i>
-                    </div>
+                <!-- Cert 3: Spring Boot Framework -->
+                <div class="bg-zinc-950/40 border border-zinc-900/80 hover:border-emerald-500/20 p-6 rounded-xl transition-all duration-300 flex flex-col justify-between group">
                     <div>
-                        <span class="font-mono text-[9px] text-zinc-500 uppercase tracking-wider block mb-1">DIGITAL INNOVATION ONE</span>
-                        <h4 class="text-sm font-bold text-white mb-1 leading-tight" data-i18n="cert3_title">DIO Bootcamps Especiais</h4>
-                        <p class="text-[11px] text-zinc-400 font-mono uppercase" data-i18n="cert3_desc">Python para Análise de Dados (Accenture) · AWS GFT Cloud · Assistentes de IA</p>
+                        <div class="flex items-center justify-between gap-4 mb-4">
+                            <span class="px-2 py-0.5 rounded text-[9px] font-mono bg-emerald-500/5 border border-emerald-500/10 text-emerald-400 font-bold" data-i18n="certs_c3_issuer">DIVERSAS ORIGENS</span>
+                            <span class="text-[10px] font-mono text-zinc-500">2026</span>
+                        </div>
+                        <h4 class="text-base font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors" data-i18n="certs_c3_title">Spring Boot & REST API Essentials</h4>
+                        <p class="text-zinc-400 text-xs leading-relaxed font-mono" data-i18n="certs_c3_desc">Desenvolvimento de rotas REST, persistência com Hibernate JPA, controle transacional, tratamento de DTOs e validação beans.</p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-zinc-900/60 flex justify-between items-center text-[11px] font-mono text-zinc-500">
+                        <span data-i18n="certs_completed">Concluída</span>
+                        <span class="text-emerald-500/80 font-bold uppercase text-[9px]" data-i18n="certs_id">ID: spring-api-98a</span>
                     </div>
                 </div>
 
@@ -646,133 +621,46 @@
 
     </main>
 
-    <!-- FOOTER -->
-    <footer class="border-t border-zinc-900 bg-zinc-950/80 mt-20 relative z-10">
-        <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between text-zinc-500 text-xs font-mono">
-            <div class="text-center md:text-left mb-4 md:mb-0">
-                <p data-i18n="footer_copy">© 2026 Matheus Barbosa Góes. Todos os direitos reservados.</p>
-                <p class="text-[10px] text-zinc-650 mt-1 uppercase" data-i18n="footer_sub">// Projetado sob a diretriz de código limpo e simplicidade extrema.</p>
+    <!-- FOOTER WITH COPYRIGHT -->
+    <footer class="border-t border-zinc-900 py-12 bg-zinc-950/30 font-mono text-xs">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-zinc-500 text-center md:text-left">
+                <span data-i18n="footer_rights">© 2026 Matheus Barbosa Góes. Todos os direitos reservados.</span>
             </div>
             
-            <div class="flex items-center gap-4">
-                <a href="https://github.com/matheusbgoes" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">GITHUB</a>
-                <span class="text-zinc-850">|</span>
-                <a href="https://linkedin.com/in/matheusgoesdev" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">LINKEDIN</a>
-                <span class="text-zinc-850">|</span>
-                <a href="mailto:mateusg96@hotmail.com" class="hover:text-emerald-400 transition-colors">EMAIL</a>
+            <div class="flex items-center gap-6 text-zinc-400">
+                <a href="https://github.com/matheusbgoes" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://linkedin.com/in/matheusgoesdev" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="mailto:mateusg96@hotmail.com" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5">
+                    <i data-lucide="mail" class="w-3.5 h-3.5"></i> Email
+                </a>
             </div>
         </div>
     </footer>
 
-
-    <!-- BACKEND JAVASCRIPT FOR DYNAMIC INTERACTIONS AND I18N -->
+    <!-- TRANSLATION & WEB ROUTING HANDLER ENGINE SCRIPT -->
     <script>
-        // Smooth scrolling for Anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth'
-                     });
-                }
-            });
-        });
-
-        // Toggle mobile menu
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        if (mobileMenuBtn && mobileMenu) {
-            mobileMenuBtn.addEventListener('click', () => {
-                mobileMenu.classList.toggle('hidden');
-                const isHidden = mobileMenu.classList.contains('hidden');
-                mobileMenuBtn.innerHTML = isHidden 
-                    ? '<i data-lucide="menu" class="w-6 h-6"></i>' 
-                    : '<i data-lucide="x" class="w-6 h-6"></i>';
-                lucide.createIcons();
-            });
-        }
-
-        // Close mobile menu on click links
-        document.querySelectorAll('.mobile-link').forEach(link => {
-            link.addEventListener('click', () => {
-                const mobileMenu = document.getElementById('mobile-menu');
-                const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-                if (mobileMenu && mobileMenuBtn) {
-                    mobileMenu.classList.add('hidden');
-                    mobileMenuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
-                    lucide.createIcons();
-                }
-            });
-        });
-
-        // Interactive filtering mechanism
-        const filterButtons = document.querySelectorAll('.filter-btn');
-        const projectCards = document.querySelectorAll('.project-card');
-
-        // Initial active button styling Setup
-        const allBtn = document.querySelector('[data-filter="all"]');
-        if (allBtn) {
-            allBtn.classList.remove('text-zinc-400');
-            allBtn.classList.add('bg-emerald-500/10', 'text-emerald-400', 'border', 'border-emerald-500/20');
-        }
-
-        filterButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Change active button styles
-                filterButtons.forEach(b => {
-                    b.classList.remove('bg-emerald-500/10', 'text-emerald-400', 'border', 'border-emerald-500/20');
-                    b.classList.add('text-zinc-400');
-                });
-                btn.classList.remove('text-zinc-400');
-                btn.classList.add('bg-emerald-500/10', 'text-emerald-400', 'border', 'border-emerald-500/20');
-
-                const filterValue = btn.getAttribute('data-filter');
-
-                projectCards.forEach(card => {
-                    if (filterValue === 'all') {
-                        card.style.display = 'block';
-                    } else if (card.getAttribute('data-category') === filterValue) {
-                        card.style.display = 'block';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-            });
-        });
-
-        // INTERNACIONALIZAÇÃO (i18n) DICTIONARY & LOGIC
+        // Multi-language dictionary containing complete site copy in PT / EN / FR
         const translations = {
             pt: {
-                // Navigation
-                nav_home: "Início",
-                nav_stacks: "Tecnologias",
-                nav_projects: "Projetos",
-                nav_exp: "Trajetória",
-                nav_certs: "Certificações",
-                // Hero / Top Bar
-                pfp_change: "Alterar Foto",
-                pfp_reset: "Restaurar original",
+                nav_home: "/Início",
+                nav_stacks: "/TECNOLOGIAS",
+                nav_projects: "/PROJETOS",
+                nav_exp: "/TRAJETÓRIA",
+                nav_certs: "/CERTIFICAÇÕES",
                 header_contact: "Contato",
                 hero_alert: "Sistemas Robustos, Automação IA & Dados Prontos",
-                hero_photo_click: "(Clique para enviar)",
-                hero_subtitle: "// DESENVOLVEDOR SOFTWARE | IA & AUTOMAÇÃO",
-                terminal_gpa_title: "Média Global de Excelência Acadêmica (GPA):",
-                terminal_gpa_value: "9.78 / 10.0 (ADS - UNINTER)",
-                terminal_alert_online: "● SISTEMA OPERACIONAL LIVE // REQUISITOS ESTÁVEIS",
-                alert_title: "CONEXÃO DISPONÍVEL",
-                alert_desc: "Matheus Barbosa Góes está atualmente ativo para contratações.",
-                hero_salute: "SAUDAÇÕES, BEM-VINDO AO MEU DEPLOY",
-                hero_title: "Engenharia de Software de Classe de Produção",
+                hero_subtitle: "// SOFTWARE DEVELOPER | AI & AUTOMATION",
                 hero_desc: "Desenvolvedor de Software dedicado ao design de APIs robustas com Java / Spring Boot, automações resilientes com Python / SQL e pipelines preditivos orientados por decisões estratégicas de negócios.",
-                hero_cta_projects: "Analisar Projetos",
-                hero_cta_resume: "Baixar Currículo",
-                term_status: "\"Dev Full Stack - Disponível\"",
-                term_gpa: "\"9.78 / 10.00 (UNINTER Excellence)\"",
-                term_python_out: "🚀 \"Automações construídas e prontas para rodar.\"",
-                term_ping_out: "HOST 172.56.0.4: AWS EC2/RDS is active [ms_ping=12ms]",
-                // Stacks
+                hero_cta_projects: "Ver Projetos",
+                term_status: '"Full Stack Eng - Aberto a propostas"',
+                term_gpa: '"9.78 / 10.00 (Excelência UNINTER)"',
+                term_python_out: '🚀 "Automações construídas e prontas para rodar."',
+                term_ping_out: 'HOST 172.56.0.4: AWS EC2/RDS ativo [ms_ping=12ms]',
                 stacks_tag: "// HABILIDADES INTEGRATIVAS",
                 stacks_title: "Tecnologias & Arquiteturas",
                 stacks_desc: "Estruturas e ferramentas operadas ativamente para resolução de problemas reais de engenharia de software e análise de dados.",
@@ -780,20 +668,18 @@
                 stacks_card2_title: "Nuvem & Infraestrutura",
                 stacks_card3_title: "Frontend",
                 stacks_card4_title: "IA & Engenharia de Dados",
-                // Projects Header
                 projects_tag: "// SISTEMAS ENTREGUES",
                 projects_title: "Projetos em Destaque",
                 projects_filter_all: "Todos",
                 projects_filter_backend: "Backend/FullStack",
                 projects_filter_ia: "IA & Dados",
-                // Project 1: Vantage ERP
                 project1_cat: "BACKEND / FULLSTACK",
-                project_repo: "Repositório",
-                project1_title: "Vantage ERP - Sistema Comercial Full Stack com Inteligência Preditiva",
+                project1_title: "Vantage ERP",
                 project1_subtitle: "Sistema Comercial Full Stack com Inteligência Preditiva",
                 project1_desc: "Arquitetura corporativa escalável com Java 17 e Spring Boot. Uso de DTOs imutáveis, tratamento global de exceções, frontend responsivo em React/Vite (padrão MVP) e módulo de Machine Learning integrado em Python para previsão de esgotamento de estoque. Deploy multi-ambiente com Docker e AWS EC2.",
                 project1_ai_title: "Módulo Inteligente Vantage AI",
-                project1_ai_desc: "Desenvolvi um algoritmo preditivo de Machine Learning em <strong class=\"text-zinc-350 font-medium font-mono\">Python</strong> integrado que cruza a velocidade média de vendas com o estoque mínimo, calculando o prazo até exaustão de cada item e disparando alertas preditivos em tempo real no dashboard.",
+                project1_ai_desc: 'Desenvolvi um algoritmo preditivo de Machine Learning em <strong class="text-zinc-350 font-medium">Python</strong> integrado que cruza a velocidade média de vendas com o estoque mínimo, calculando o prazo até exaustão de cada item e disparando alertas preditivos em tempo real no dashboard.',
+                project_repo: "Repositório",
                 project1_infra_title: "// MAPA DE INFRAESTRUTURA",
                 project_local_stack: "Ambiente Local",
                 project_dev_env: "Ambiente de Desenvolvimento",
@@ -802,7 +688,6 @@
                 project_cloud_prod: "Nuvem em Produção",
                 project_cloud_provider: "Amazon Web Services",
                 project1_cloud_desc: "Imagem Docker rodando em instâncias AWS EC2 & RDS DB",
-                // Project 2: AI Assistant
                 project2_cat: "IA & ENGENHARIA DE DADOS",
                 project2_title: "AI Virtual Assistant & Automation Pipelines",
                 project2_subtitle: "Assistente IA & Pipelines de Extração e Validação",
@@ -815,367 +700,406 @@
                 project2_side_assets: "Artefatos extraídos: mais de 20 ativos",
                 project2_side_schema: "Validação: Esquema em conformidade com a especificação YAML",
                 project2_side_scheduler: "● ATIVO - Agendamento horário de busca habilitado",
-                // Experience
                 exp_tag: "// TRAJETÓRIA REAL",
                 exp_title: "Experiência & Formação",
                 exp_section_title: "Experiência de Atuação",
                 exp_date: "Abril 2016 – Setembro 2025",
                 exp_role: "Gerente de Vendas e Analytics",
                 exp_li1: "Desenvolvimento de scripts de automação em Python com redução de 65% no tempo de relatórios operacionais (50k+ registros/mês).",
-                exp_li2: "Consultas SQL complexas aumentando aprovações saudáveis em 18%.",
-                exp_li3: "Integração de APIs REST reduzindo erros manuais em 40%.",
-                // Education
+                exp_li2: "Modelagem de consultas SQL complexas para o banco de dados de clientes, automatizando filtragens e otimizando a taxa de aprovação saudável em 18%.",
+                exp_li3: "Integração de APIs REST para comunicação de transações de crédito, reduzindo gargalos sistêmicos e erros manuais em 40%.",
                 edu_section_title: "Formação Acadêmica",
                 edu_degree_tag: "CURSO SUPERIOR DE TECNOLOGIA",
                 edu_degree_title: "Análise e Desenvolvimento de Sistemas",
-                edu_completion: "Previsão de Conclusão: 2027",
-                edu_gpa_tag: "// Média Global de Excelência Acadêmica",
-                edu_gpa_desc: "Graduação Tecnológica em Análise e Desenvolvimento de Sistemas. Previsão: 2027. Média Global de Excelência Acadêmica: 9.78 / 10.0.",
-                edu_qual_title: "// QUALIFICACOES-CHAVE",
-                edu_qual1: "Automação com Python, SQL e ETL de alta performance",
-                edu_qual2: "Modelagem de API REST robustas com Java / Spring Boot",
-                edu_qual3: "Expertise na integração do SDK Google AI Studio e Prompts",
-                edu_qual4: "Bilinguismo técnico fluido (Português & Inglês Fluente)",
-                // Certifications
-                certs_tag: "// CAPACITAÇÕES EXCEPCIONAIS",
-                certs_title: "Certificações de Engenharia",
-                cert1_title: "Certificado Profissional Google AI",
-                cert1_desc: "IA Generativa, Ajuste de Modelos, APIs Gemini, pipelines de PLN",
-                cert2_title: "Anthropic Learning Platform (18 cursos)",
-                cert2_desc: "API Claude, MCP, Claude Code, Fluência em IA, Bedrock",
-                cert3_title: "DIO Bootcamps Especiais",
-                cert3_desc: "Python para Análise de Dados (Accenture) · AWS GFT Cloud · Assistentes de IA",
-                // Footer
-                footer_copy: "© 2026 Matheus Barbosa Góes. Todos os direitos reservados.",
-                footer_sub: "// Projetado sob a diretriz de código limpo e simplicidade extrema.",
-                // Toasts
-                toast_invalid_type_title: "Tipo de Arquivo Inválido",
-                toast_invalid_type_desc: "Por favor, envie uma imagem nos formatos PNG, JPG, JPEG ou WEBP.",
-                toast_size_limit_title: "Arquivo Muito Grande",
-                toast_size_limit_desc: "Sua foto de perfil deve ter no máximo 2MB para evitar estouro do armazenamento.",
+                edu_completion: "Previsão: Dezembro 2026",
+                edu_score: "GPA: 9.78 / 10",
+                edu_honors_title: "Destaque Acadêmico",
+                edu_honors_desc: "Notas máximas obtidas consecutivamente nas disciplinas de Programação, Estrutura de Dados e Engenharia de Software.",
+                certs_tag: "// CREDENCIAIS ADQUIRIDAS",
+                certs_title: "Certificações de Mercado",
+                certs_desc: "Mapeamento de titulações e capacitações de tecnologia emitidas por instituições influentes do ecossistema.",
+                certs_c1_issuer: "AWS",
+                certs_c1_title: "AWS Cloud Essentials",
+                certs_c1_desc: "Conhecimentos fundamentais de serviços em nuvem, segurança, arquitetura web escalável e faturamento AWS.",
+                certs_c2_issuer: "ALURA / ORACLE",
+                certs_c2_title: "Java SE: Orientação a Objetos",
+                certs_c2_desc: "Domínio aprofundado do paradigma OOP, controle de loops, herança, polimorfismo, interfaces e tratamento de exceções com Java.",
+                certs_c3_issuer: "DIVERSAS ORIGENS",
+                certs_c3_title: "Spring Boot & REST API Essentials",
+                certs_c3_desc: "Desenvolvimento de rotas REST, persistência com Hibernate JPA, controle transacional, tratamento de DTOs e validação beans.",
+                certs_completed: "Concluída",
+                certs_id: "ID CREDENCIAL",
+                footer_rights: "© 2026 Matheus Barbosa Góes. Todos os direitos reservados.",
+                toast_invalid_type_title: "Erro de Tipo",
+                toast_invalid_type_desc: "Apenas imagens PNG, JPG, JPEG ou WEBP são aceitas.",
+                toast_size_limit_title: "Limite de Tamanho",
+                toast_size_limit_desc: "O arquivo selecionado excede o limite máximo permitido de 2MB.",
+                toast_upload_title: "Upload Concluído",
+                toast_upload_desc: "Sua foto de perfil foi alterada e gravada localmente com sucesso.",
                 toast_reset_title: "Foto Restaurada",
-                toast_reset_desc: "Sua foto de perfil original foi restaurada com sucesso!",
-                toast_upload_title: "Sucesso no Upload",
-                toast_upload_desc: "Foto de perfil alterada com sucesso e salva localmente!"
+                toast_reset_desc: "A foto de perfil padrão do portfólio foi restaurada com sucesso.",
+                pfp_change: "Alterar Foto",
+                hero_photo_click: "(Clique para enviar)"
             },
             en: {
-                // Navigation
-                nav_home: "Home",
-                nav_stacks: "Technologies",
-                nav_projects: "Projects",
-                nav_exp: "Trajectory",
-                nav_certs: "Certifications",
-                // Hero / Top Bar
-                pfp_change: "Change Photo",
-                pfp_reset: "Restore Original",
+                nav_home: "/Home",
+                nav_stacks: "/TECHNOLOGIES",
+                nav_projects: "/PROJECTS",
+                nav_exp: "/TRAJECTORY",
+                nav_certs: "/CERTIFICATIONS",
                 header_contact: "Contact",
-                hero_alert: "Robust Systems, AI Automation & Data Ready",
-                hero_photo_click: "(Click to upload)",
+                hero_alert: "Robust Systems, AI Automation & Dynamic Pipelines",
                 hero_subtitle: "// SOFTWARE DEVELOPER | AI & AUTOMATION",
-                terminal_gpa_title: "Academic Excellence GPA (Grade Point Average):",
-                terminal_gpa_value: "9.78 / 10.0 (SE - UNINTER)",
-                terminal_alert_online: "● SYSTEM OPERATIONAL LIVE // REQUIREMENTS STABLE",
-                alert_title: "CONNECTION AVAILABLE",
-                alert_desc: "Matheus Barbosa Góes is currently open for business proposals.",
-                hero_salute: "GREETINGS, WELCOME TO MY DEPLOY",
-                hero_title: "Production-Class Software Engineering",
                 hero_desc: "Software Developer dedicated to designing robust APIs with Java / Spring Boot, resilient automations with Python / SQL, and predictive pipelines driven by strategic business decisions.",
-                hero_cta_projects: "Analyze Projects",
-                hero_cta_resume: "Download Resume",
-                term_status: "\"Full Stack Eng - Open for roles\"",
-                term_gpa: "\"9.78 / 10.00 (UNINTER Excellence)\"",
-                term_python_out: "🚀 \"Automations built and ready to deploy.\"",
-                term_ping_out: "HOST 172.56.0.4: AWS EC2/RDS is active [ms_ping=12ms]",
-                // Stacks
+                hero_cta_projects: "View Projects",
+                term_status: '"Full Stack Eng - Open for roles"',
+                term_gpa: '"9.78 / 10.00 (UNINTER Academic Excellence)"',
+                term_python_out: '🚀 "Automations designed, tested and ready to run."',
+                term_ping_out: 'HOST 172.56.0.4: AWS EC2/RDS is active [ms_ping=12ms]',
                 stacks_tag: "// INTEGRATIVE SKILLS",
                 stacks_title: "Technologies & Architectures",
-                stacks_desc: "Structures and tools actively operated to solve real-world software engineering and data analytics problems.",
-                stacks_card1_title: "Backend & Architecture",
+                stacks_desc: "Frameworks and database environments actively operated to solve real engineering and data validation challenges.",
+                stacks_card1_title: "Backend & Systems Arch",
                 stacks_card2_title: "Cloud & Infrastructure",
-                stacks_card3_title: "Frontend",
+                stacks_card3_title: "Frontend Engineering",
                 stacks_card4_title: "AI & Data Engineering",
-                // Projects Header
-                projects_tag: "// SHIPPED SYSTEMS",
+                projects_tag: "// COMPLETED DEPLOYMENTS",
                 projects_title: "Featured Projects",
                 projects_filter_all: "All",
                 projects_filter_backend: "Backend/FullStack",
                 projects_filter_ia: "AI & Data",
-                // Project 1: Vantage ERP
                 project1_cat: "BACKEND / FULLSTACK",
+                project1_title: "Vantage ERP",
+                project1_subtitle: "Enterprise Full Stack System with Predictive Stock Analytics",
+                project1_desc: "Scalable enterprise architecture built with Java 17 and Spring Boot. Utilizes immutable DTOs, global exception handling, a responsive React/Vite frontend (MVP pattern), and an integrated Python Machine Learning module for inventory stockout forecasting. Managed with Docker and deployed on AWS EC2.",
+                project1_ai_title: "Vantage AI Forecast Engine",
+                project1_ai_desc: 'Developed and embedded an integrated <strong class="text-zinc-350 font-medium">Python</strong> Machine Learning algorithm that correlates average sales velocity with safety margins, estimating stock depletion timelines and triggering real-time console alerts.',
                 project_repo: "Repository",
-                project1_title: "Vantage ERP - Sistema Comercial Full Stack com Inteligência Preditiva",
-                project1_subtitle: "Full Stack Commercial System with Predictive Analysis",
-                project1_desc: "Scalable enterprise architecture with Java 17 and Spring Boot. Features immutable DTOs, global exception handling, a responsive React/Vite frontend (MVP pattern), and an integrated Python Machine Learning module for stock depletion forecasting. Multi-environment deployment with Docker and AWS EC2.",
-                project1_ai_title: "Vantage AI Intelligent Module",
-                project1_ai_desc: "Developed an integrated Machine Learning predictive algorithm in <strong class=\"text-zinc-350 font-medium font-mono\">Python</strong> that correlates average sales velocity with minimum stock level, calculating time-to-exhaustion for each item and firing real-time predictive alerts on the dashboard.",
-                project1_infra_title: "// INFRASTRUCTURE MAP",
-                project_local_stack: "Local Stack",
-                project_dev_env: "Development Environment",
-                project1_local_desc: "Vite React + Docker Box + Postgres Container",
+                project1_infra_title: "// INFRASTRUCTURE TOPOLOGY",
+                project_local_stack: "Local Environment",
+                project_dev_env: "Development Sandbox Workspace",
+                project1_local_desc: "Vite React + Docker Desktop Container + PostgreSQL Engine",
                 project_deployed_via: "⬇ Deployed via CI/CD ⬇",
-                project_cloud_prod: "Cloud Production",
-                project_cloud_provider: "Amazon Web Services",
-                project1_cloud_desc: "Docker Image running on AWS EC2 & RDS DB instances",
-                // Project 2: AI Assistant
+                project_cloud_prod: "Production Cloud Environment",
+                project_cloud_provider: "Amazon Web Services (AWS)",
+                project1_cloud_desc: "Docker Image hosted live on AWS EC2 nodes & managed RDS database",
                 project2_cat: "AI & DATA ENGINEERING",
                 project2_title: "AI Virtual Assistant & Automation Pipelines",
-                project2_subtitle: "AI Assistant & Extraction / Validation Pipelines",
-                project2_desc: "Conversational assistant built with Python and integrated with the Google AI Studio API using advanced prompt engineering. Includes robust data engineering pipelines to extract JSON payloads from external APIs, automated tabular transformation, and schema validation using Python and SQL.",
-                project2_pipeline_title: "Automated Data Pipeline",
-                project2_pipeline_desc: "Structured scheduled scripts and pipelines to extract raw data from third-party commercial/real estate APIs, transforming them into organized tables with severe corporate validations.",
-                project2_side_title: "// AI DIAGNOSTIC RESPONSE",
-                project2_side_load: "INFO: loading_google_gemini_model...",
-                project2_side_success: "SUCCESS: Dialogue pipeline instantiated.",
-                project2_side_assets: "Artifacts extracted: 20+ assets",
-                project2_side_schema: "Validation: Schema conforms to YAML specification",
-                project2_side_scheduler: "● RUNNING - Hourly fetching enabled",
-                // Experience
-                exp_tag: "// REAL TRAJECTORY",
+                project2_subtitle: "Intelligent Assistant & ETL Extraction Pipelines",
+                project2_desc: "Conversational assistant built with Python, integrated into Google AI Studio API via advanced prompt engineering techniques. Includes reliable, hourly scheduled data ingestion workflows designed to pull structured mock JSON data, execute ETL transformations, and validate layouts.",
+                project2_pipeline_title: "Automated Data Ingestion Pipelines",
+                project2_pipeline_desc: "Engineered robust Python scheduler modules to extract raw datasets from real-estate/commercial external REST endpoints, flattening files and running continuous schema validation checks.",
+                project2_side_title: "// IA DIAGNOSTIC REPORT",
+                project2_side_load: "INFO: initializing_google_gemini_model...",
+                project2_side_success: "SUCCESS: Conversational API session established.",
+                project2_side_assets: "Scraped Data Payload: 20+ active documents",
+                project2_side_schema: "Validation: Schemas fully conform to strict YAML declarations",
+                project2_side_scheduler: "● ACTIVE - Hourly system scheduler is enabled",
+                exp_tag: "// CAREER PATH",
                 exp_title: "Experience & Education",
-                exp_section_title: "Professional Experience",
+                exp_section_title: "Professional Milestones",
                 exp_date: "April 2016 – September 2025",
-                exp_role: "Sales & Analytics Manager",
-                exp_li1: "Developed Python automation scripts reducing operational reporting time by 65% for over 50k monthly records.",
-                exp_li2: "Structured complex SQL queries increasing healthy credit approvals by 18%.",
-                exp_li3: "Integrated REST APIs reducing manual entry errors by 40%.",
-                // Education
-                edu_section_title: "Academic Background",
+                exp_role: "Sales & Data Analytics Manager",
+                exp_li1: "Designed custom Python automation scripts, cutting down operational reporting overhead by 65% across 50k+ monthly audit entries.",
+                exp_li2: "Authored advanced SQL data filtering queries to query transactional history, scaling healthy business credit authorization speeds by 18%.",
+                exp_li3: "Integrated external credit REST APIs, completely bypass-routing manual processing mistakes and improving operational bandwidth by 40%.",
+                edu_section_title: "Education Track",
                 edu_degree_tag: "BACHELOR OF TECHNOLOGY",
-                edu_degree_title: "Systems Analysis & Software Development",
-                edu_completion: "Expected Graduation: 2027",
-                edu_gpa_tag: "// Global Academic Excellence GPA",
-                edu_gpa_desc: "Associate Degree in Systems Analysis and Development. Expected Graduation: 2027. Academic Excellence GPA: 9.78 / 10.0.",
-                edu_qual_title: "// KEY QUALIFICATIONS",
-                edu_qual1: "High-performance Python, SQL, and robust ETL automation",
-                edu_qual2: "Designing solid REST APIs with Java / Spring Boot frameworks",
-                edu_qual3: "Expertise in Google AI Studio SDK integration and prompt tuning",
-                edu_qual4: "Fully fluent native Portuguese and professional English",
-                // Certifications
-                certs_tag: "// EXCEPTIONAL SKILLS",
-                certs_title: "Engineering Certifications",
-                cert1_title: "Google AI Professional Certificate",
-                cert1_desc: "Generative AI, Model tuning, Gemini APIs, NLP pipelines",
-                cert2_title: "Anthropic Learning Platform (18 courses)",
-                cert2_desc: "API Claude, MCP, Claude Code, AI Fluency, Bedrock",
-                cert3_title: "DIO Special Bootcamps",
-                cert3_desc: "Python for Data Analysis (Accenture) · AWS GFT Cloud · AI Assistants",
-                // Footer
-                footer_copy: "© 2026 Matheus Barbosa Góes. All rights reserved.",
-                footer_sub: "// Engineered following clean code guidelines and extreme simplicity.",
-                // Toasts
-                toast_invalid_type_title: "Invalid File Type",
-                toast_invalid_type_desc: "Please upload a valid image file in PNG, JPG, JPEG, or WEBP format.",
-                toast_size_limit_title: "File Too Large",
-                toast_size_limit_desc: "Your profile photo must be under 2MB to prevent local storage limit issues.",
-                toast_reset_title: "Photo Restored",
-                toast_reset_desc: "Your original profile photo was successfully restored!",
+                edu_degree_title: "Software Analysis and Development",
+                edu_completion: "Expected Completion: December 2026",
+                edu_score: "GPA: 9.78 / 10",
+                edu_honors_title: "Academic Honors",
+                edu_honors_desc: "Consecutively achieved top academic marks across Data Structures, Object-Oriented Programming, and Software Engineering tracks.",
+                certs_tag: "// CREDENTIALS",
+                certs_title: "Professional Certifications",
+                certs_desc: "Industry-standard qualifications and training certificates earned from global education providers.",
+                certs_c1_issuer: "AWS",
+                certs_c1_title: "AWS Cloud Essentials",
+                certs_c1_desc: "Foundational core concepts regarding Amazon Cloud systems, resource scaling, security parameters, and VPC management.",
+                certs_c2_issuer: "ALURA / ORACLE",
+                certs_c2_title: "Java SE: Object-Oriented Development",
+                certs_c2_desc: "In-depth OOP expertise, interfaces, polymorphism, Java memory cycles, loop controllers, and comprehensive exception handling.",
+                certs_c3_issuer: "DIVERSAS ORIGENS",
+                certs_c3_title: "Spring Boot & REST API Essentials",
+                certs_c3_desc: "Exhaustive API endpoint routing, JPA continuous Hibernate mappings, transactional controllers, beans validations and DTO wrappers.",
+                certs_completed: "Completed",
+                certs_id: "CREDENTIAL ID",
+                footer_rights: "© 2026 Matheus Barbosa Góes. All rights reserved.",
+                toast_invalid_type_title: "File Type Error",
+                toast_invalid_type_desc: "Only PNG, JPG, JPEG, and WEBP images are supported.",
+                toast_size_limit_title: "Size Limit Exceeded",
+                toast_size_limit_desc: "The selected file exceeds the maximum allowed upload limit of 2MB.",
                 toast_upload_title: "Upload Successful",
-                toast_upload_desc: "Profile photo successfully updated and cached locally!"
+                toast_upload_desc: "Your profile picture has been updated and securely stored in your local session.",
+                toast_reset_title: "Avatar Reset",
+                toast_reset_desc: "The default system profile avatar has been successfully restored.",
+                pfp_change: "Change Photo",
+                hero_photo_click: "(Click to upload)"
             },
             fr: {
-                // Navigation
-                nav_home: "Accueil",
-                nav_stacks: "Technologies",
-                nav_projects: "Projets",
-                nav_exp: "Parcours",
-                nav_certs: "Certifications",
-                // Hero / Top Bar
-                pfp_change: "Changer Photo",
-                pfp_reset: "Restaurer l'origine",
+                nav_home: "/Accueil",
+                nav_stacks: "/STECHNOLOGIES",
+                nav_projects: "/PROJETS",
+                nav_exp: "/PARCOURS",
+                nav_certs: "/CERTIFICATIONS",
                 header_contact: "Contact",
-                hero_alert: "Systèmes Robustes, Automation IA & Données Prêts",
-                hero_photo_click: "(Cliquer pour envoyer)",
-                hero_subtitle: "// DÉVELOPPEUR LOGICIEL | IA & AUTOMATION",
-                terminal_gpa_title: "Moyenne Initiale d'Excellence Académique (GPA):",
-                terminal_gpa_value: "9.78 / 10.0 (ADS - UNINTER)",
-                terminal_alert_online: "● SYSTÈME EN SERVICE LIVE // PARAMÈTRES STABLES",
-                alert_title: "CONNEXION DISPONIBLE",
-                alert_desc: "Matheus Barbosa Góes est actuellement ouvert aux opportunités.",
-                hero_salute: "SALUTATIONS, BIENVENUE SUR MON IMPLANTATION",
-                hero_title: "Ingénierie Logicielle de Classe Production",
-                hero_desc: "Développeur Logiciel dédié à la conception d'APIs robustes com Java / Spring Boot, d'automations résilientes avec Python / SQL e de pipelines prédictifs guidés par des décisions estratégiques d'affaires.",
-                hero_cta_projects: "Analyser Projets",
-                hero_cta_resume: "Télécharger le CV",
-                term_status: "\"Dév Full Stack - Disponible\"",
-                term_gpa: "\"9.78 / 10.00 (UNINTER Excellence)\"",
-                term_python_out: "🚀 \"Automations intégrées et prêtes à rouler.\"",
-                term_ping_out: "HOST 172.56.0.4: AWS EC2/RDS is active [ms_ping=12ms]",
-                // Stacks
-                stacks_tag: "// COMPÉTENCES INTÉGRATIVES",
+                hero_alert: "Systèmes Robustes, Automatisation IA & Flux de Données",
+                hero_subtitle: "// SOFTWARE DEVELOPER | AI & AUTOMATION",
+                hero_desc: "Développeur de Logiciels dédié à la conception d'API robustes avec Java / Spring Boot, d'automatisations résilientes avec Python / SQL et de pipelines prédictifs guidés par des décisions commerciales stratégiques.",
+                hero_cta_projects: "Voir Projets",
+                term_status: '"Full Stack Eng - Ouvert aux propositions"',
+                term_gpa: '"GP: 9.78 / 10.00 (Excellence UNINTER)"',
+                term_python_out: '🚀 "Automations prêtes à être exécutées."',
+                term_ping_out: 'HOST 172.56.0.4: AWS EC2/RDS est actif [ms_ping=12ms]',
+                stacks_tag: "// COMPÉTENCES COMPLÉMENTAIRES",
                 stacks_title: "Technologies & Architectures",
-                stacks_desc: "Structures et outils activement exploités pour résoudre de réels problèmes d'ingénierie logicielle et d'analyse de données.",
-                stacks_card1_title: "Backend & Architecture",
+                stacks_desc: "Ensembles technologiques et environnements de bases de données activement manipulés pour résoudre des problèmes complexes.",
+                stacks_card1_title: "Backend & Arch des Systèmes",
                 stacks_card2_title: "Cloud & Infrastructure",
-                stacks_card3_title: "Frontend",
-                stacks_card4_title: "IA & Ingénierie de Données",
-                // Projects Header
-                projects_tag: "// SYSTÈMES LIVRÉS",
-                projects_title: "Projet à la Une",
+                stacks_card3_title: "Ingénierie Frontend",
+                stacks_card4_title: "IA & Sciences de Données",
+                projects_tag: "// DEPLOYMENTS DISPONIBLES",
+                projects_title: "Projets Principaux",
                 projects_filter_all: "Tous",
                 projects_filter_backend: "Backend/FullStack",
                 projects_filter_ia: "IA & Données",
-                // Project 1: Vantage ERP
                 project1_cat: "BACKEND / FULLSTACK",
-                project_repo: "Dépôt",
-                project1_title: "Vantage ERP - Sistema Comercial Full Stack com Inteligência Preditiva",
-                project1_subtitle: "Système Commercial Full Stack avec Intelligence Prédictive",
-                project1_desc: "Architecture d'entreprise évolutive avec Java 17 et Spring Boot. Comprend des DTO immuables, une gestion globale des exceptions, um frontend React/Vite réactif (modèle MVP) et un module de Machine Learning Python intégré para la prévision de l'épuisement des stocks. Déploiement multi-environnement avec Docker et AWS EC2.",
-                project1_ai_title: "Module Intelligent Vantage AI",
-                project1_ai_desc: "Création d'un algorithme de Machine Learning sous <strong class=\"text-zinc-300 font-medium\">Python</strong> qui croise la vitesse de vente avec le stock minimum, estimant le délai de rupture et générant des alertes en temps réel sur le tableau de bord.",
-                project1_infra_title: "// PLAN D'INFRASTRUCTURE",
+                project1_title: "Vantage ERP",
+                project1_subtitle: "Application Commerciale complète avec Analyse Prédictive",
+                project1_desc: "Architecture d'entreprise évolutive construite en Java 17 et Spring Boot. DTOs immuables, contrôleurs globaux d'erreurs, interface réactive construite en React/Vite (modèle MVP) et module de Machine Learning Python pour l'analyse des ruptures de stock. Hébergé via Docker sur AWS EC2.",
+                project1_ai_title: "Moteur prédictif Vantage AI",
+                project1_ai_desc: 'Mise en œuvre d\'un algorithme prédictif autonome en <strong class="text-zinc-350 font-medium">Python</strong> qui évalue la consommation des stocks par rapport aux ventes moyennes, alertant en direct en cas d\'épuisement.',
+                project_repo: "Dépôt GitHub",
+                project1_infra_title: "// TOPOLOGIE DES PRODUCTIONS",
                 project_local_stack: "Environnement Local",
-                project_dev_env: "Développement",
-                project1_local_desc: "Vite React + Docker Box + Base PostgreSQL",
+                project_dev_env: "Espace de Développement local",
+                project1_local_desc: "Vite React + Docker Desktop sandbox + PostgreSQL",
                 project_deployed_via: "⬇ Déployé via CI/CD ⬇",
-                project_cloud_prod: "Hébergement Production",
-                project_cloud_provider: "Amazon Web Services",
-                project1_cloud_desc: "Image Docker fonctionnant sur des serveurs AWS EC2 & RDS",
-                // Project 2: AI Assistant
-                project2_cat: "IA & INGENIERIE DE DONNÉES",
+                project_cloud_prod: "Environnement Cloud de Production",
+                project_cloud_provider: "Amazon Web Services (AWS)",
+                project1_cloud_desc: "Image Docker hébergée sur des instances AWS EC2 avec base RDS appairée",
+                project2_cat: "IA & SCIENCES DE DONNÉES",
                 project2_title: "AI Virtual Assistant & Automation Pipelines",
-                project2_subtitle: "Assistant Conversationnel IA & Pipelines de Validation",
-                project2_desc: "Assistant conversationnel construit en Python et intégré à l'API Google AI Studio via une ingénierie de prompt avancée. Comprend des pipelines d'ingénierie de données robustes pour extraire des charges utiles JSON d'API externes, une transformation tabulaire automatisée et une validation de schéma avec Python et SQL.",
-                project2_pipeline_title: "Pipeline de Données Automatisé",
-                project2_pipeline_desc: "Élaboration de routines planifiées de collecte et d'ingestion de données brutes d'API tierces du secteur de l'immobilier, assurant leur mise en conformité face à de stricts schémas de validation.",
-                project2_side_title: "// RAPPORT DE CONTROLE IA",
+                project2_subtitle: "Assistant Intelligent & Pipelines d'ingestion ETL",
+                project2_desc: "Assistant de conversation écrit en Python et connecté à l'API Google AI Studio par ingénierie de prompt. Comprend différents modules planifiés pour extraire automatiquement les collections JSON d'API tierces, orchestrer l'ETL et valider la structure.",
+                project2_pipeline_title: "Pipelines d'ingestion de données",
+                project2_pipeline_desc: "Conception de routines Python planifiées pour interroger les API REST immobilières, restructurer les fichiers plats bruts et valider l'intégrité.",
+                project2_side_title: "// RAPPORT D'EXECUTION IA",
                 project2_side_load: "INFO: chargement_du_modele_gemini...",
-                project2_side_success: "SUCCÈS: Pipeline conversationnel instancié.",
-                project2_side_assets: "Objets extraits: plus de 20 fichiers",
-                project2_side_schema: "Validation: Le schéma correspond à la spécification YAML",
-                project2_side_scheduler: "● EN FONCTIONNEMENT - Synchronisation horaire active",
-                // Experience
-                exp_tag: "// TRAJECTOIRE RÉELLE",
-                exp_title: "Parcours & Éducation",
-                exp_section_title: "Expérience Professionnelle",
-                exp_date: "Avril 2016 – September 2025",
-                exp_role: "Responsable Ventes et Analytics",
-                exp_li1: "Développement de scripts d'automatisation Python réduisant de 65% le tempo des rapports opérationnels (50k+ enregistrements/mois).",
-                exp_li2: "Requêtes SQL complexes augmentant les approbations de crédit saines de 18%.",
-                exp_li3: "Intégration d'API REST réduisant les erreurs manuelles de 40%.",
-                // Education
-                edu_section_title: "Cursus Académique",
-                edu_degree_tag: "FORMATION SUPÉRIEURE DE TECHNOLOGIE",
-                edu_degree_title: "Analyse & Développement d'Applications",
-                edu_completion: "Diplôme prévu en: 2027",
-                edu_gpa_tag: "// Score Moyen d'Excellence Académique (GPA)",
-                edu_gpa_desc: "Diplôme d'Associé en Analyse et Développement de Systèmes. Fin d'études prévue: 2027. Moyenne d'Excellence Académique: 9.78 / 10.0.",
-                edu_qual_title: "// COMPÉTENCES MAJEURES",
-                edu_qual1: "Automatisation haute-performance Python, MySQL et structures ETL",
-                edu_qual2: "Réalisation d'API REST de production avec Java / Spring Boot",
-                edu_qual3: "Expertise de l'API Google AI Studio et ingénierie de prompt",
-                edu_qual4: "Bilinguisme professionnel éprouvé (Portugais & Anglais Fluide)",
-                // Certifications
-                certs_tag: "// COMPÉTENCES SPÉCIFIQUES",
-                certs_title: "Certifications Techniques",
-                cert1_title: "Certificat Professionnel Google AI",
-                cert1_desc: "IA Générative, Ajustemement de Modèles, APIs Gemini, pipelines de NLP",
-                cert2_title: "Anthropic Learning Platform (18 cours)",
-                cert2_desc: "API Claude, MCP, Claude Code, Maîtrise de l'IA, Bedrock",
-                cert3_title: "Bootcamps Spéciaux DIO",
-                cert3_desc: "Python pour l'Analyse de Données (Accenture) · AWS GFT Cloud · Assistants IA",
-                // Footer
-                footer_copy: "© 2026 Matheus Barbosa Góes. Tous droits réservés.",
-                footer_sub: "// Conçu conformément aux principes clean code et de sobriété architecturale.",
-                // Toasts
-                toast_invalid_type_title: "Fichier Non Conforme",
-                toast_invalid_type_desc: "Veuillez charger un fichier image valide au format PNG, JPG, JPEG ou WEBP.",
-                toast_size_limit_title: "Fichier Trop Volumineux",
-                toast_size_limit_desc: "Votre avatar doit faire moins de 2 Mo afin de préserver les quotas de stockage.",
-                toast_reset_title: "Image Restaurée",
-                toast_reset_desc: "Votre avatar initial a été réinitialisé avec succès !",
-                toast_upload_title: "Importation Réussie",
-                toast_upload_desc: "Votre image de profil a été mise à jour et stockée localement !"
+                project2_side_success: "SUCCÈS: Session API connectée.",
+                project2_side_assets: "Données importées : plus de 20 documents",
+                project2_side_schema: "Validation: Schéma conforme aux règles YAML",
+                project2_side_scheduler: "● ACTIF - Scheduler d'importation horaire activé",
+                exp_tag: "// TRAJECTOIRE PROFESSIONNELLE",
+                exp_title: "Expérience & Formation",
+                exp_section_title: "Mon Parcours",
+                exp_date: "Avril 2016 – Septembre 2025",
+                exp_role: "Directeur des Ventes et de l'Analyse des Données",
+                exp_li1: "Développement de scripts d'automatisation en Python, entraînant une diminution de 65 % du temps de traitement sur plus de 50 000 transactions mensuelles.",
+                exp_li2: "Modélisation de requêtes SQL analytiques de bases de données, améliorant de 18 % l'approbation des décisions saines.",
+                exp_li3: "Intégration d'API REST de paiement sécurisé tierces, éliminant les erreurs d'entrée manuelle de 40 %.",
+                edu_section_title: "Cursus Scolaire",
+                edu_degree_tag: "DIPLÔME DE TECHNOLOGIE SUPÉRIEURE",
+                edu_degree_title: "Analyse et Développement de Logiciels",
+                edu_completion: "Diplôme attendu: Décembre 2026",
+                edu_score: "Moyenne: 9.78 / 10",
+                edu_honors_title: "Distingue de l'Excellence",
+                edu_honors_desc: "Félicitations consécutives du jury pour d'excellents résultats obtenus en programmation, structures de données et gestion de projets.",
+                certs_tag: "// CREDENTIALS ACCRÉDITÉS",
+                certs_title: "Certifications",
+                certs_desc: "Qualifications professionnelles et accréditations techniques obtenues auprès d'organismes mondiaux.",
+                certs_c1_issuer: "AWS",
+                certs_c1_title: "AWS Cloud Essentials",
+                certs_c1_desc: "Connaissances fondamentales sur les services cloud d'Amazon, le déploiement d'applications, la sécurité IAM et la gestion de réseau VPC.",
+                certs_c2_issuer: "ALURA / ORACLE",
+                certs_c2_title: "Java SE: Programmation de l'Objet",
+                certs_c2_desc: "Règles avancées de POO, débug de mémoire Java, structures de boucles complexes, polymorphisme et gestion des exceptions.",
+                certs_c3_issuer: "DIVERSES ORIGENS",
+                certs_c3_title: "Spring Boot & REST API Essentials",
+                certs_c3_desc: "Création complète d'API RESTful stables, routage complexe, persistance Hibernate ORM, beans validations et objets DTO.",
+                certs_completed: "Complété",
+                certs_id: "ID CREDENTIAL",
+                footer_rights: "© 2026 Matheus Barbosa Góes. Tous droits réservés.",
+                toast_invalid_type_title: "Format Non Valide",
+                toast_invalid_type_desc: "Seuls les formats PNG, JPG, JPEG et WEBP sont acceptés.",
+                toast_size_limit_title: "Fichier Trop Lourd",
+                toast_size_limit_desc: "La taille maximale autorisée pour le profil est limitée à 2 Mo.",
+                toast_upload_title: "Téléchargement Réussi",
+                toast_upload_desc: "Votre nouvelle photo a bien été enregistrée localement pour cette session.",
+                toast_reset_title: "Avatar Réinitialisé",
+                toast_reset_desc: "La photo de profil par défaut a été restaurée avec succès.",
+                pfp_change: "Changer Photo",
+                hero_photo_click: "(Cliquez pour envoyer)"
             }
         };
 
-        // Cache for current language
-        let currentLang = "pt";
+        let currentLang = 'pt';
+
+        // Helper to format/render nodes containing dynamic raw HTML safely on translation switch 
+        const isHTMLProperty = (key) => {
+            return ['project1_ai_desc'].includes(key);
+        }
 
         function setLanguage(lang) {
             if (!translations[lang]) return;
             currentLang = lang;
 
-            // Save choice in localStorage
-            localStorage.setItem('matheus_lang_pref', lang);
-
-            // Update DOM text dynamically
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (translations[lang][key]) {
-                    // Prepend/append children or sub elements if needed, or simply overwrite innerHTML
-                    el.innerHTML = translations[lang][key];
-                }
-            });
-
-            // Update language switcher active indicator classes
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                const bLang = btn.getAttribute('data-lang');
-                if (bLang === lang) {
-                    btn.className = "lang-btn px-2 py-0.5 text-[10px] font-bold tracking-wider rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 shadow-[0_0_10px_rgba(16,185,129,0.15)] cursor-pointer select-none";
+            // 1. Manage translation class styling toggle visual queues 
+            document.querySelectorAll('#language-switcher button').forEach(btn => {
+                if (btn.getAttribute('data-lang') === lang) {
+                    btn.className = "lang-btn bg-emerald-500 text-zinc-950 px-2 py-0.5 text-[10px] font-bold tracking-wider rounded select-none shadow-[0_0_12px_rgba(16,185,129,0.3)]";
                 } else {
-                    btn.className = "lang-btn px-2 py-0.5 text-[10px] font-bold tracking-wider rounded text-zinc-500 hover:text-zinc-300 transition-colors duration-300 cursor-pointer select-none";
+                    btn.className = "lang-btn text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/50 px-2 py-0.5 text-[10px] font-bold tracking-wider rounded transition-all duration-300 cursor-pointer select-none";
                 }
             });
 
-            // Recreate Lucide Icons to prevent broken svg symbols in translated DOM
-            lucide.createIcons();
+            // 2. Perform DOM query lookup substitutions 
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const translationKey = element.getAttribute('data-i18n');
+                if (translations[lang][translationKey]) {
+                    if (isHTMLProperty(translationKey)) {
+                        element.innerHTML = translations[lang][translationKey];
+                    } else {
+                        element.innerText = translations[lang][translationKey];
+                    }
+                }
+            });
+
+            // Recreate Lucide Icons with global library mapping to prevent broken svg symbols in translated DOM
+            lucide.createIcons({ icons: lucide.icons });
         }
 
-        // Initialize user language choice on load
-        window.addEventListener('DOMContentLoaded', () => {
-            const savedLang = localStorage.getItem('matheus_lang_pref') || 'pt';
-            setLanguage(savedLang);
+        // Initialize default language (PT)
+        document.addEventListener('DOMContentLoaded', () => {
+            setLanguage('pt');
         });
 
-        // Show toast function with keys
-        function showToast(titleKey, descKey, isError = false) {
+        // Toggle Responsive Navbar Dropdown 
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                
+                // Swap Lucide attribute to render corresponding toggled states without runtime errors
+                if (mobileMenu.classList.contains('hidden')) {
+                    menuIcon.setAttribute('data-lucide', 'menu');
+                } else {
+                    menuIcon.setAttribute('data-lucide', 'x');
+                }
+                lucide.createIcons({ icons: lucide.icons });
+            });
+        }
+
+        // Collapse mobile menu upon click of links on mobile
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    if (menuIcon) {
+                        menuIcon.setAttribute('data-lucide', 'menu');
+                        lucide.createIcons({ icons: lucide.icons });
+                    }
+                }
+            });
+        });
+
+        // Filter Portfolio Cards Logic (Categories Filtering)
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+
+                // Adjust visual toggles for filtering categories list buttons
+                filterButtons.forEach(b => {
+                    if (b === btn) {
+                        b.className = "filter-btn bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 px-3 py-1.5 rounded transition-all duration-300 font-mono text-[11px] font-bold cursor-pointer select-none";
+                    } else {
+                        b.className = "filter-btn text-zinc-400 hover:text-zinc-200 px-3 py-1.5 rounded transition-all duration-300 font-mono text-[11px] font-bold cursor-pointer select-none";
+                    }
+                });
+
+                // Animate lists
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'block';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, 50);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(10px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Micro-Interaction: Cyber alert terminal log prompt click
+        const cyberAlert = document.getElementById('cyber-alert');
+        if (cyberAlert) {
+            cyberAlert.addEventListener('click', () => {
+                showToast('Vantage AI', 'Monitoramento e compilações em constante integridade.', false);
+            });
+        }
+
+        // Generic Toast Handler Trigger Utils
+        let toastTimeout;
+        function showToast(titleKey, messageKey, isError) {
             const toast = document.getElementById('toast-banner');
-            const toastMsg = document.getElementById('toast-message');
-            const toastTitle = document.getElementById('toast-title');
             const toastIconWrapper = document.getElementById('toast-icon-wrapper');
             const toastIcon = document.getElementById('toast-icon');
+            const toastTitle = document.getElementById('toast-title');
+            const toastMessage = document.getElementById('toast-message');
 
-            if (toast && toastMsg) {
-                // Translate using our current language dictionary
-                const titleText = translations[currentLang][titleKey] || titleKey;
-                const descText = translations[currentLang][descKey] || descKey;
+            if (toast) {
+                // Determine translation strings or fallback standard messages
+                const resolvedTitle = translations[currentLang][titleKey] || titleKey;
+                const resolvedMessage = translations[currentLang][messageKey] || messageKey;
 
-                if (toastTitle) toastTitle.textContent = titleText;
-                toastMsg.textContent = descText;
+                if (toastTitle) toastTitle.innerText = resolvedTitle;
+                if (toastMessage) toastMessage.innerText = resolvedMessage;
 
-                // Dynamically style for Success or Error
+                // Adjust aesthetics re-render variables based on error boolean
                 if (isError) {
-                    toast.className = "fixed bottom-6 right-6 z-50 transform translate-y-12 opacity-0 pointer-events-none transition-all duration-350 max-w-sm w-full bg-zinc-950 border border-red-500/35 shadow-[0_4px_25px_rgba(239,68,68,0.15)] rounded-xl p-4 flex items-start gap-3";
+                    toast.classList.replace('border-emerald-500/35', 'border-red-500/35');
+                    toast.classList.replace('shadow-[0_4px_25px_rgba(16,185,129,0.15)]', 'shadow-[0_4px_25px_rgba(239,68,68,0.15)]');
                     if (toastIconWrapper) {
                         toastIconWrapper.className = "h-8 w-8 rounded-lg bg-red-500/10 border border-red-500/20 flex items-center justify-center text-red-500 shrink-0";
                     }
                     if (toastIcon) {
                         toastIcon.setAttribute('data-lucide', 'alert-triangle');
-                    }
-                    if (toastTitle) {
-                        toastTitle.className = "text-xs font-mono font-bold text-red-400 uppercase tracking-wider";
+                        if (toastTitle) toastTitle.className = "text-xs font-mono font-bold text-red-400 uppercase tracking-wider";
                     }
                 } else {
-                    toast.className = "fixed bottom-6 right-6 z-50 transform translate-y-12 opacity-0 pointer-events-none transition-all duration-350 max-w-sm w-full bg-zinc-950 border border-emerald-500/35 shadow-[0_4px_25px_rgba(16,185,129,0.15)] rounded-xl p-4 flex items-start gap-3";
+                    toast.classList.replace('border-red-500/35', 'border-emerald-500/35');
+                    toast.classList.replace('shadow-[0_4px_25px_rgba(239,68,68,0.15)]', 'shadow-[0_4px_25px_rgba(16,185,129,0.15)]');
                     if (toastIconWrapper) {
                         toastIconWrapper.className = "h-8 w-8 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0";
                     }
                     if (toastIcon) {
                         toastIcon.setAttribute('data-lucide', 'check-circle-2');
-                    }
-                    if (toastTitle) {
-                        toastTitle.className = "text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider";
+                        if (toastTitle) toastTitle.className = "text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider";
                     }
                 }
 
-                // recreate lucide icons inside toast
-                lucide.createIcons();
+                lucide.createIcons({ icons: lucide.icons });
 
+                // Render Toast Visible 
                 toast.classList.remove('translate-y-12', 'opacity-0', 'pointer-events-none');
                 toast.classList.add('translate-y-0', 'opacity-100');
-                
-                if (window.toastTimeout) clearTimeout(window.toastTimeout);
-                window.toastTimeout = setTimeout(() => {
+
+                // Auto-hide scheduler
+                clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(() => {
                     hideToast();
                 }, 5000);
             }
@@ -1194,79 +1118,8 @@
             toastClose.addEventListener('click', hideToast);
         }
 
-        // Profile Photo Setup & LocalStorage Persistence with Guardrails & Reset
-        const profileImg = document.getElementById('profile-img');
-        const profileUpload = document.getElementById('profile-upload');
-        const resetProfileBtn = document.getElementById('reset-profile-btn');
-
-        const updateResetButtonVisibility = () => {
-            if (resetProfileBtn) {
-                if (localStorage.getItem('matheus_profile_photo')) {
-                    resetProfileBtn.classList.remove('hidden');
-                } else {
-                    resetProfileBtn.classList.add('hidden');
-                }
-            }
-        };
-
-        if (profileImg && profileUpload) {
-            // Load saved photo from localStorage if exists
-            const savedPhoto = localStorage.getItem('matheus_profile_photo');
-            if (savedPhoto) {
-                profileImg.src = savedPhoto;
-            }
-            updateResetButtonVisibility();
-
-            profileUpload.addEventListener('change', function(e) {
-                const file = e.target.files[0];
-                if (file) {
-                    // 1. Extension check
-                    const validTypes = ['image/png', 'image/jpeg', 'image/jpg', 'image/webp'];
-                    if (!validTypes.includes(file.type)) {
-                        showToast('toast_invalid_type_title', 'toast_invalid_type_desc', true);
-                        profileUpload.value = '';
-                        return;
-                    }
-
-                    // 2. Size check (2MB)
-                    const maxSize = 2 * 1024 * 1024; // 2MB
-                    if (file.size > maxSize) {
-                        showToast('toast_size_limit_title', 'toast_size_limit_desc', true);
-                        profileUpload.value = '';
-                        return;
-                    }
-
-                    const reader = new FileReader();
-                    reader.onload = function() {
-                        profileImg.src = reader.result;
-                        localStorage.setItem('matheus_profile_photo', reader.result);
-                        updateResetButtonVisibility();
-                        showToast('toast_upload_title', 'toast_upload_desc', false);
-                    };
-                    reader.readAsDataURL(file);
-                }
-            });
-        }
-
-        // Reset Profile Button listener
-        if (resetProfileBtn) {
-            resetProfileBtn.addEventListener('click', function(e) {
-                e.stopPropagation();
-                e.preventDefault();
-                localStorage.removeItem('matheus_profile_photo');
-                if (profileImg) {
-                    profileImg.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300&h=300";
-                }
-                if (profileUpload) {
-                    profileUpload.value = '';
-                }
-                updateResetButtonVisibility();
-                showToast('toast_reset_title', 'toast_reset_desc', false);
-            });
-        }
-
-        // Initialize Lucide icons
-        lucide.createIcons();
+        // Initialize Lucide icons with global library mapping
+        lucide.createIcons({ icons: lucide.icons });
     </script>
 
     <!-- Elegant Toast Alert Container -->
