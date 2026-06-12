@@ -6,29 +6,23 @@
     <title>Matheus Barbosa Góes | Software Developer</title>
     <meta name="description" content="Desenvolvedor Full Stack focado em Engenharia de Software, Automação com Python e Inteligência de Dados.">
     
-    <!-- Open Graph / Facebook / LinkedIn -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://github.com/matheusbgoes">
+    <meta property="og:url" content="https://matheusbgoes.github.io/portfolio/">
     <meta property="og:title" content="Matheus Barbosa Góes | Software Developer">
     <meta property="og:description" content="Desenvolvedor Full Stack focado em Engenharia de Software, Automação com Python e Inteligência de Dados.">
-    <meta property="og:image" content="Foto.jpg">
+    <meta property="og:image" content="perfil.jpg">
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://github.com/matheusbgoes">
+    <meta property="twitter:url" content="https://matheusbgoes.github.io/portfolio/">
     <meta property="twitter:title" content="Matheus Barbosa Góes | Software Developer">
     <meta property="twitter:description" content="Desenvolvedor Full Stack focado em Engenharia de Software, Automação com Python e Inteligência de Dados.">
-    <meta property="twitter:image" content="Foto.jpg">
+    <meta property="twitter:image" content="perfil.jpg">
 
-    <!-- Tailwind CSS v4 CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Lucide Icons via CDN -->
     <script src="https://unpkg.com/lucide@latest"></script>
-    <!-- FontAwesome Icons for brand socials -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         @theme {
@@ -81,7 +75,6 @@
 <body class="cyber-grid relative min-h-screen">
     <div class="absolute inset-0 cyber-radial pointer-events-none z-0"></div>
 
-    <!-- HEADER / NAVIGATION -->
     <header class="sticky top-0 z-50 backdrop-blur-md border-b border-zinc-900/80 bg-zinc-950/40">
         <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
             <a href="#inicio" class="flex items-center gap-2 group">
@@ -93,7 +86,6 @@
                 </span>
             </a>
             
-            <!-- Desktop Nav -->
             <nav class="hidden md:flex items-center gap-6 font-mono text-xs text-zinc-400">
                 <a href="#inicio" class="hover:text-emerald-400 transition-colors" data-i18n="nav_home">/Início</a>
                 <a href="#stacks" class="hover:text-emerald-400 transition-colors" data-i18n="nav_stacks">/TECNOLOGIAS</a>
@@ -108,14 +100,12 @@
                       <i data-lucide="mail" class="w-3.5 h-3.5"></i> <span data-i18n="header_contact">Contato</span>
                   </a>
                 </div>
-                <!-- Mobile Menu Button -->
                 <button id="mobile-menu-btn" class="md:hidden flex items-center text-zinc-400 hover:text-white transition-colors">
                     <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
                 </button>
             </div>
         </div>
 
-        <!-- Mobile Nav Dropdown -->
         <div id="mobile-menu" class="hidden md:hidden border-b border-zinc-900 bg-zinc-950/95 px-4 py-4 absolute w-full left-0 z-50 flex flex-col gap-4 font-mono text-xs">
             <a href="#inicio" class="mobile-link text-zinc-300 hover:text-emerald-400 transition-colors py-1" data-i18n="nav_home">/Início</a>
             <a href="#stacks" class="mobile-link text-zinc-300 hover:text-emerald-400 transition-colors py-1" data-i18n="nav_stacks">/TECNOLOGIAS</a>
@@ -127,25 +117,21 @@
 
     <main class="max-w-6xl mx-auto px-4 relative z-10">
         
-        <!-- HERO SECTION -->
         <section id="inicio" class="min-h-[85vh] flex flex-col justify-center py-16 md:py-24 border-b border-zinc-900/50">
-            <div id="cyber-alert" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-emerald-400 text-xs font-mono w-max mb-6">
+            <div id="cyber-alert" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-emerald-400 text-xs font-mono w-max mb-6 cursor-pointer select-none">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                 <span data-i18n="hero_alert">Sistemas Robustos, Automação IA & Dados Prontos</span>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-7 flex flex-col md:flex-row gap-8 items-center md:items-start text-center md:text-left">
-                    <!-- Profile Photo Block -->
                     <div class="relative group shrink-0 select-none">
                         <div class="absolute -inset-1.5 bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 rounded-2xl blur-md opacity-25 group-hover:opacity-60 transition duration-500 animate-pulse"></div>
                         <div class="relative h-44 w-44 rounded-2xl border border-zinc-800 bg-zinc-950 overflow-hidden shadow-[0_4px_30px_rgba(0,0,0,0.5)] flex items-center justify-center">
-                            <!-- Photo -->
-                            <img id="profile-img" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAIBAQEBAQIBAQECAgICAgQDAgICAgUEBAMEBgUGBgYFBgYGBwkIBgcJBwYGCAsICQoKCgoKBggLDAsKDAkKCgr/2wBDAQICAgICAgUDAwUKBwYHCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgr/wAARCADIAKADASEAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanYzeHl6goOEhYaHiImKkpOUlZaXmJmqqGqd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oAMBAAIRAxEAAAD+ZaT71Pj++K7TSIpPvitA6g/jSgXUPiGkF1D4hpXUHiGgXUPiH98U6T71FOPvCgBy/ep9aRFIWlxS0mMWgDApaXmFpXWAnMLXIDmko5By68AsUAtOkoA6j/ep0feFFOP3RQA5fvVIK0TqD+NA7qDxDSguYfENILmHxFSi6g8QUAuofEKOUn3hSjrRSpN9mUArS7r7p/fFKAWl3XmFAOpA6eYUpf8AcFOkr3ZQBy066gDpCUtA6/p66B99SgFoU69f3DQAdfUIcwtSAtS+ZQAdaAnWnb6uAAdSAtTv0+7XIK0feFO6X3XIDmEpff0C969w9SAtLu6E96UdYB1p3Wl7pQC96X3S+Z98UdIAVp++uYUBK990AnNLQPeFO6/p/fFFAAdb1C98UBKXff3SkgHSl99KAdIAVpUtSAdaAdetL/vmgHWnf6D96kBaVOuugXUPvCgpXS+6UoHL3XIDmF96dAOpQ607/YVf+7QC9094B0pe9UAdetW9YUdIKUvqUAtLv6+YUBK96UdIAVpedcA60BL3SgHWpefUoBff3ClG6gHWndfvfep0v3qP3RSgdaKUnXgDlAOtdL98UfepG6C9KeYoXoKceAKKceAKceAKUeAKKcenAKceAKUceAKUeAKKceAd8vukv3gKOvVUnuF7pS77++K7SgHWgfepQOtA61b1C96UDvXSPuoB0rpeg7pedUAdetKAdetIAdaV/3xQAdaV++KAfel3SgdaKceAUTrQCnHgCnHpS96AdKAdfepAC1KOunffFFA60/pQA63ulAdO/Wnf6hDqXIDrTulLsTpeYUBKfT9wUAnWhvXgCgpW9SgADvTvXqE7++KR0H0/cP319SgHWgHWnf7CgHWgHWpfUoAArTvUgO/WnDqAdfepAC1L3WgJSl94UgBaXffNIB1pXSPvUgHeupAFrp/fSgfepG6Bff3QpQA6+ZQCUpfvUpSgdaUdbelIB0o6WerelIB0o6Wt9/b1pU+9XfegXvR1vUdI6U6X3pQDpTpf/9k=" alt="Matheus Barbosa Góes" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105">
+                            <img id="profile-img" src="./perfil.jpg" alt="Matheus Barbosa Góes" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105">
                         </div>
                     </div>
 
-                    <!-- Right Block content -->
                     <div class="flex-1">
                         <span class="font-mono text-emerald-400 text-xs md:text-sm tracking-widest block mb-2 uppercase font-semibold" data-i18n="hero_subtitle">// SOFTWARE DEVELOPER | AI & AUTOMATION</span>
                         <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-white mb-6">
@@ -156,7 +142,6 @@
                             Desenvolvedor de Software dedicado ao design de APIs robustas com Java / Spring Boot, automações resilientes com Python / SQL e pipelines preditivos orientados por decisões estratégicas de negócios.
                         </p>
 
-                        <!-- CTAs -->
                         <div class="flex flex-wrap items-center justify-center md:justify-start gap-4">
                             <a href="#projetos" class="bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 px-6 py-3 rounded-lg text-zinc-950 font-semibold text-sm transition-all duration-300 shadow-[0_4px_20px_rgba(16,185,129,0.25)] hover:shadow-[0_4px_30px_rgba(16,185,129,0.4)] transform hover:-translate-y-0.5 flex items-center gap-2">
                                 <i data-lucide="terminal" class="w-4 h-4"></i> <span data-i18n="hero_cta_projects">Ver Projetos</span>
@@ -174,7 +159,6 @@
                                 </a>
                             </div>
 
-                            <!-- Cyberpunk Language Switcher with Static Globe Label -->
                             <div class="flex items-center gap-1 bg-zinc-900/80 border border-zinc-800/80 p-1 rounded-lg ml-0 md:ml-2 font-mono" id="language-switcher">
                                 <div class="px-2 py-1 text-zinc-500 flex items-center gap-1.5 select-none" id="lang-label" title="Selecionar Idioma / Select Language">
                                     <i data-lucide="globe" class="w-3.5 h-3.5 text-emerald-400"></i>
@@ -190,7 +174,6 @@
                     </div>
                 </div>
 
-                <!-- Interactive Terminal Card -->
                 <div class="lg:col-span-5 w-full">
                     <div class="w-full bg-zinc-950/80 border border-zinc-850 rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.5)] font-mono text-xs text-zinc-300">
                         <div class="px-4 py-3 bg-zinc-900/40 border-b border-zinc-900 flex items-center justify-between">
@@ -207,8 +190,8 @@
                                 <span class="text-zinc-500">$</span> <span class="text-emerald-400 font-bold">cat matheus_profile.json</span>
                             </div>
                             <div class="text-zinc-400 pl-4 border-l border-zinc-900 space-y-1">
-                                <p><span class="text-cyan-400">"status"</span>: <span class="text-yellow-400" data-i18n="term_status">"Full Stack Eng - Open for roles"</span>,</p>
-                                <p><span class="text-cyan-400">"gpa"</span>: <span class="text-emerald-400" data-i18n="term_gpa">"9.78 / 10.00 (UNINTER Excellence)"</span>,</p>
+                                <p><span class="text-cyan-400">"status"</span>: <span class="text-yellow-400" data-i18n="term_status">"Full Stack Eng - Aberto a propostas"</span>,</p>
+                                <p><span class="text-cyan-400">"gpa"</span>: <span class="text-emerald-400" data-i18n="term_gpa">"9.78 / 10.00 (Excelência UNINTER)"</span>,</p>
                                 <p><span class="text-cyan-400">"location"</span>: <span class="text-zinc-200">"Recife, PE / Salvador, BA"</span>,</p>
                                 <p><span class="text-cyan-400">"core"</span>: ["Spring Boot", "React", "Python", "SQL"]</p>
                             </div>
@@ -222,7 +205,7 @@
                                 <span class="text-zinc-500">$</span> <span class="text-emerald-400 font-bold">ping -c 1 core_infra_aws</span>
                             </div>
                             <div class="text-cyan-400 pl-4 border-l border-zinc-900 text-[10px]" data-i18n="term_ping_out">
-                                HOST 172.56.0.4: AWS EC2/RDS is active [ms_ping=12ms]
+                                HOST 172.56.0.4: AWS EC2/RDS ativo [ms_ping=12ms]
                             </div>
                         </div>
                     </div>
@@ -231,7 +214,6 @@
         </section>
 
 
-        <!-- TECHNICAL STACKS SECTION -->
         <section id="stacks" class="py-20 border-b border-zinc-900/50">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
                 <div>
@@ -245,7 +227,6 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 
-                <!-- Card 1: Backend & Arquitetura -->
                 <div class="bg-zinc-950/40 border border-zinc-900 hover:border-emerald-500/30 p-6 rounded-xl transition-all duration-300 hover:shadow-[0_8px_30px_rgba(16,185,129,0.03)] group">
                     <div class="h-10 w-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-6 group-hover:scale-110 transition-transform duration-300">
                         <i data-lucide="database" class="w-5 h-5"></i>
@@ -261,7 +242,6 @@
                     </ul>
                 </div>
 
-                <!-- Card 2: Nuvem & Infraestrutura -->
                 <div class="bg-zinc-950/40 border border-zinc-900 hover:border-cyan-500/30 p-6 rounded-xl transition-all duration-300 hover:shadow-[0_8px_30px_rgba(6,182,212,0.03)] group">
                     <div class="h-10 w-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 mb-6 group-hover:scale-110 transition-transform duration-300">
                         <i data-lucide="cloud" class="w-5 h-5"></i>
@@ -277,7 +257,6 @@
                     </ul>
                 </div>
 
-                <!-- Card 3: Frontend -->
                 <div class="bg-zinc-950/40 border border-zinc-900 hover:border-emerald-500/30 p-6 rounded-xl transition-all duration-300 hover:shadow-[0_8px_30px_rgba(16,185,129,0.03)] group">
                     <div class="h-10 w-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-6 group-hover:scale-110 transition-transform duration-300">
                         <i data-lucide="layers" class="w-5 h-5"></i>
@@ -293,7 +272,6 @@
                     </ul>
                 </div>
 
-                <!-- Card 4: IA & Engenharia de Dados -->
                 <div class="bg-zinc-950/40 border border-zinc-900 hover:border-cyan-500/30 p-6 rounded-xl transition-all duration-300 hover:shadow-[0_8px_30px_rgba(6,182,212,0.03)] group">
                     <div class="h-10 w-10 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 mb-6 group-hover:scale-110 transition-transform duration-300">
                         <i data-lucide="cpu" class="w-5 h-5"></i>
@@ -313,7 +291,6 @@
         </section>
 
 
-        <!-- FEATURED PROJECTS SECTION WITH INTERACTIVE FILTERING -->
         <section id="projetos" class="py-20 border-b border-zinc-900/50">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
                 <div>
@@ -321,7 +298,6 @@
                     <h2 class="text-3xl font-bold tracking-tight text-white" data-i18n="projects_title">Projetos em Destaque</h2>
                 </div>
                 
-                <!-- Category Selectors Filter -->
                 <div class="flex items-center gap-1.5 bg-zinc-950 p-1 rounded-lg border border-zinc-900 mt-6 md:mt-0 font-mono text-[11px] font-bold">
                     <button data-filter="all" class="filter-btn px-3 py-1.5 rounded transition-all duration-300 cursor-pointer select-none" data-i18n="projects_filter_all">Todos</button>
                     <button data-filter="backend" class="filter-btn text-zinc-400 px-3 py-1.5 rounded transition-all duration-300 cursor-pointer select-none" data-i18n="projects_filter_backend">Backend/FullStack</button>
@@ -329,28 +305,24 @@
                 </div>
             </div>
 
-            <!-- Dynamic Projects Grid container -->
             <div class="space-y-12">
                 
-                <!-- Project Node 1: Vantage ERP -->
                 <div class="project-card bg-zinc-950/20 border border-zinc-900/80 rounded-2xl overflow-hidden hover:border-emerald-500/20 transition-all duration-500" data-category="backend">
                     <div class="grid grid-cols-1 lg:grid-cols-12">
                         
-                        <!-- Left Block: Details -->
                         <div class="p-8 lg:col-span-7 flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="px-2.5 py-0.5 rounded text-[10px] font-mono bg-zinc-900 border border-zinc-800 text-emerald-400 font-bold tracking-wider" data-i18n="project1_cat">BACKEND / FULLSTACK</span>
                                     <span class="text-xs font-mono text-zinc-500">2026</span>
                                 </div>
-                                <h3 class="text-2xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors" data-i18n="project1_title">Vantage ERP - Sistema Comercial Full Stack com Inteligência Preditiva</h3>
+                                <h3 class="text-2xl font-bold text-white mb-2" data-i18n="project1_title">Vantage ERP</h3>
                                 <p class="text-emerald-400/80 font-mono text-xs mb-4" data-i18n="project1_subtitle">Sistema Comercial Full Stack com Inteligência Preditiva</p>
                                 
                                 <p class="text-zinc-400 text-sm mb-6 leading-relaxed" data-i18n="project1_desc">
                                     Arquitetura corporativa escalável com Java 17 e Spring Boot. Uso de DTOs imutáveis, tratamento global de exceções, frontend responsivo em React/Vite (padrão MVP) e módulo de Machine Learning integrado em Python para previsão de esgotamento de estoque. Deploy multi-ambiente com Docker e AWS EC2.
                                 </p>
 
-                                <!-- Specialized Box highlight -->
                                 <div class="p-4 rounded-lg bg-zinc-950 border border-zinc-905 flex gap-3 items-start mb-6">
                                     <div class="h-7 w-7 rounded bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
                                         <i data-lucide="sparkles" class="w-4 h-4"></i>
@@ -364,7 +336,6 @@
                                 </div>
                             </div>
 
-                            <!-- Badges -->
                             <div class="flex flex-wrap gap-1.5 mb-6">
                                 <span class="px-2 py-1 bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono rounded">Java 17</span>
                                 <span class="px-2 py-1 bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono rounded">Spring Boot</span>
@@ -376,7 +347,6 @@
                                 <span class="px-2 py-1 bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono rounded">AWS EC2</span>
                             </div>
 
-                            <!-- Actions -->
                             <div>
                                 <a href="https://github.com/matheusbgoes" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-400 hover:text-emerald-400 font-mono text-xs transition-colors duration-300">
                                     <i data-lucide="github" class="w-4 h-4"></i> <span data-i18n="project_repo">Repositório</span> <i data-lucide="external-link" class="w-3 h-3"></i>
@@ -384,7 +354,6 @@
                             </div>
                         </div>
 
-                        <!-- Right Block: Infrastructure topology graphics representation -->
                         <div class="lg:col-span-5 bg-zinc-950 p-8 border-t lg:border-t-0 lg:border-l border-zinc-900 flex flex-col justify-center">
                             <div class="text-zinc-500 uppercase font-bold tracking-widest text-[9px] mb-2 border-b border-zinc-900 pb-2" data-i18n="project1_infra_title">// MAPA DE INFRAESTRUTURA</div>
                             <div class="space-y-4 font-mono text-xs">
@@ -406,25 +375,22 @@
                 </div>
 
 
-                <!-- Project Node 2: AI Virtual Assistant -->
                 <div class="project-card bg-zinc-950/20 border border-zinc-900/80 rounded-2xl overflow-hidden hover:border-cyan-500/20 transition-all duration-500" data-category="ia">
                     <div class="grid grid-cols-1 lg:grid-cols-12">
                         
-                        <!-- Left Block: Details -->
                         <div class="p-8 lg:col-span-7 flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-4">
                                     <span class="px-2.5 py-0.5 rounded text-[10px] font-mono bg-zinc-900 border border-zinc-800 text-cyan-400 font-bold tracking-wider" data-i18n="project2_cat">IA & ENGENHARIA DE DADOS</span>
                                     <span class="text-xs font-mono text-zinc-500">2026</span>
                                 </div>
-                                <h3 class="text-2xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors" data-i18n="project2_title">AI Virtual Assistant & Automation Pipelines</h3>
+                                <h3 class="text-2xl font-bold text-white mb-2" data-i18n="project2_title">AI Virtual Assistant & Automation Pipelines</h3>
                                 <p class="text-cyan-400/80 font-mono text-xs mb-4" data-i18n="project2_subtitle">Assistente IA & Pipelines de Extração e Validação</p>
                                 
                                 <p class="text-zinc-400 text-sm mb-6 leading-relaxed" data-i18n="project2_desc">
-                                    Assistente conversacional desenvolvido em Python integrado à API do Google AI Studio via engenharia de prompt avançada. Inclui pipelines robustos de engenharia de dados para extração de payloads JSON de APIs externas, transformação tabular automatizada e validação de esquemas com Python e SQL.
+                                    Assistente conversacional desenvolvido em Python integrado à API do Google AI Studio via engenharia de prompt avançada. Inclui pipelines robustos de engenharia de dados para extração de payloads JSON de APIs externas, transformation tabular automatizada e validação de esquemas com Python e SQL.
                                 </p>
 
-                                <!-- Specialized Box highlight -->
                                 <div class="p-4 rounded-lg bg-zinc-950 border border-zinc-905 flex gap-3 items-start mb-6">
                                     <div class="h-7 w-7 rounded bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 shrink-0 mt-0.5">
                                         <i data-lucide="database" class="w-4 h-4"></i>
@@ -438,7 +404,6 @@
                                 </div>
                             </div>
 
-                            <!-- Badges -->
                             <div class="flex flex-wrap gap-1.5 mb-6">
                                 <span class="px-2 py-1 bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono rounded">Python 3</span>
                                 <span class="px-2 py-1 bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono rounded">Google AI Studio API</span>
@@ -449,7 +414,6 @@
                                 <span class="px-2 py-1 bg-zinc-900 border border-zinc-800 text-[10px] text-zinc-300 font-mono rounded">SQL ETL</span>
                             </div>
 
-                            <!-- Actions -->
                             <div>
                                 <a href="https://github.com/matheusbgoes" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-400 hover:text-cyan-400 font-mono text-xs transition-colors duration-300">
                                     <i data-lucide="github" class="w-4 h-4"></i> <span data-i18n="project_repo">Repositório</span> <i data-lucide="external-link" class="w-3 h-3"></i>
@@ -457,7 +421,6 @@
                             </div>
                         </div>
 
-                        <!-- Right Block: Simulated terminal execution output -->
                         <div class="lg:col-span-5 bg-zinc-950 p-8 border-t lg:border-t-0 lg:border-l border-zinc-900 flex flex-col justify-center">
                             <div class="text-zinc-500 uppercase font-bold tracking-widest text-[9px] mb-2 border-b border-zinc-900 pb-2" data-i18n="project2_side_title">// RESPOSTA DO DIAGNÓSTICO IA</div>
                             <div class="bg-zinc-900/30 border border-zinc-900 p-4 rounded-lg font-mono text-[11px] space-y-2.5 text-zinc-400 leading-normal">
@@ -478,7 +441,6 @@
         </section>
 
 
-        <!-- TRAJECTORY SECTION (EXPERIENCE & EDUCATION) -->
         <section id="experiencia" class="py-20 border-b border-zinc-900/50">
             <div class="text-center md:text-left mb-16">
                 <span class="font-mono text-emerald-400 text-xs tracking-widest block mb-2" data-i18n="exp_tag">// TRAJETÓRIA REAL</span>
@@ -487,13 +449,11 @@
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 
-                <!-- Experience list -->
                 <div class="lg:col-span-7 space-y-8">
                     <h3 class="text-lg font-bold text-zinc-200 border-b border-zinc-900 pb-3 flex items-center gap-2" data-i18n="exp_section_title">
                         <i data-lucide="briefcase" class="w-4 h-4 text-emerald-400"></i> Experiência de Atuação
                     </h3>
 
-                    <!-- Node 1: Top Light -->
                     <div class="relative pl-6 border-l border-zinc-900 space-y-4">
                         <div class="absolute h-2.5 w-2.5 rounded-full bg-emerald-400 -left-[5.5px] top-1.5 border border-[#050507]"></div>
                         
@@ -503,7 +463,6 @@
                             <p class="text-zinc-400 text-sm font-semibold">Top Light Comércio de Lustres LTDA.</p>
                         </div>
                         
-                        <!-- List key highlights -->
                         <ul class="space-y-3.5 text-zinc-400 text-sm leading-relaxed">
                             <li class="flex items-start gap-2.5">
                                 <span class="text-emerald-400 font-mono mt-0.5 select-none">▶</span>
@@ -511,17 +470,16 @@
                             </li>
                             <li class="flex items-start gap-2.5">
                                 <span class="text-emerald-400 font-mono mt-0.5 select-none">▶</span>
-                                <span data-i18n="exp_li2">Consultas SQL complexas aumentando aprovações saudáveis em 18%.</span>
+                                <span data-i18n="exp_li2">Modelagem de consultas SQL complexas para o banco de dados de clientes, automatizando filtragens e otimizando a taxa de aprovação saudável em 18%.</span>
                             </li>
                             <li class="flex items-start gap-2.5">
                                 <span class="text-emerald-400 font-mono mt-0.5 select-none">▶</span>
-                                <span data-i18n="exp_li3">Integração de APIs REST reduzindo erros manuais em 40%.</span>
+                                <span data-i18n="exp_li3">Integração de APIs REST para comunicação de transações de crédito, reduzindo gargalos sistêmicos e erros manuais em 40%.</span>
                             </li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Education & core details -->
                 <div class="lg:col-span-5 space-y-8">
                     <h3 class="text-lg font-bold text-zinc-200 border-b border-zinc-900 pb-3 flex items-center gap-2" data-i18n="edu_section_title">
                         <i data-lucide="graduation-cap" class="w-4 h-4 text-cyan-400"></i> Formação Acadêmica
@@ -539,7 +497,6 @@
                             <span class="text-emerald-400 font-bold" data-i18n="edu_score">GPA: 9.78 / 10</span>
                         </div>
 
-                        <!-- Specialized block badge for academia -->
                         <div class="flex gap-2.5 items-start text-xs font-mono text-zinc-400 bg-zinc-950/80 p-3 rounded-lg border border-zinc-900">
                             <i data-lucide="award" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
                             <div>
@@ -554,7 +511,6 @@
         </section>
 
 
-        <!-- PROFESSIONAL CERTIFICATIONS SECTION (GRID LAYOUT) -->
         <section id="certificacoes" class="py-20 border-b border-zinc-900/50">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
                 <div>
@@ -568,7 +524,6 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 
-                <!-- Cert 1: AWS Cloud Essentials -->
                 <div class="bg-zinc-950/40 border border-zinc-900/80 hover:border-emerald-500/20 p-6 rounded-xl transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-4">
@@ -576,7 +531,7 @@
                             <span class="text-[10px] font-mono text-zinc-500">2026</span>
                         </div>
                         <h4 class="text-base font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors" data-i18n="certs_c1_title">AWS Cloud Essentials</h4>
-                        <p class="text-zinc-400 text-xs leading-relaxed font-mono" data-i18n="certs_c1_desc">Conhecimentos fundamentais de serviços em nuvem, segurança, arquitetura web escalável e faturamento AWS.</p>
+                        <p class="text-zinc-400 text-xs leading-relaxed font-mono" data-i18n="certs_c1_desc">Conhecimentos fundamentais de serviços em nuvem, segurança, architecture web escalável e faturamento AWS.</p>
                     </div>
                     <div class="mt-4 pt-4 border-t border-zinc-900/60 flex justify-between items-center text-[11px] font-mono text-zinc-500">
                         <span data-i18n="certs_completed">Concluída</span>
@@ -584,7 +539,6 @@
                     </div>
                 </div>
 
-                <!-- Cert 2: Oracle Java Certified SE -->
                 <div class="bg-zinc-950/40 border border-zinc-900/80 hover:border-emerald-500/20 p-6 rounded-xl transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-4">
@@ -600,7 +554,6 @@
                     </div>
                 </div>
 
-                <!-- Cert 3: Spring Boot Framework -->
                 <div class="bg-zinc-950/40 border border-zinc-900/80 hover:border-emerald-500/20 p-6 rounded-xl transition-all duration-300 flex flex-col justify-between group">
                     <div>
                         <div class="flex items-center justify-between gap-4 mb-4">
@@ -621,7 +574,6 @@
 
     </main>
 
-    <!-- FOOTER WITH COPYRIGHT -->
     <footer class="border-t border-zinc-900 py-12 bg-zinc-950/30 font-mono text-xs">
         <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
             <div class="text-zinc-500 text-center md:text-left">
@@ -642,7 +594,6 @@
         </div>
     </footer>
 
-    <!-- TRANSLATION & WEB ROUTING HANDLER ENGINE SCRIPT -->
     <script>
         // Multi-language dictionary containing complete site copy in PT / EN / FR
         const translations = {
@@ -729,17 +680,7 @@
                 certs_c3_desc: "Desenvolvimento de rotas REST, persistência com Hibernate JPA, controle transacional, tratamento de DTOs e validação beans.",
                 certs_completed: "Concluída",
                 certs_id: "ID CREDENCIAL",
-                footer_rights: "© 2026 Matheus Barbosa Góes. Todos os direitos reservados.",
-                toast_invalid_type_title: "Erro de Tipo",
-                toast_invalid_type_desc: "Apenas imagens PNG, JPG, JPEG ou WEBP são aceitas.",
-                toast_size_limit_title: "Limite de Tamanho",
-                toast_size_limit_desc: "O arquivo selecionado excede o limite máximo permitido de 2MB.",
-                toast_upload_title: "Upload Concluído",
-                toast_upload_desc: "Sua foto de perfil foi alterada e gravada localmente com sucesso.",
-                toast_reset_title: "Foto Restaurada",
-                toast_reset_desc: "A foto de perfil padrão do portfólio foi restaurada com sucesso.",
-                pfp_change: "Alterar Foto",
-                hero_photo_click: "(Clique para enviar)"
+                footer_rights: "© 2026 Matheus Barbosa Góes. Todos os direitos reservados."
             },
             en: {
                 nav_home: "/Home",
@@ -786,7 +727,7 @@
                 project2_cat: "AI & DATA ENGINEERING",
                 project2_title: "AI Virtual Assistant & Automation Pipelines",
                 project2_subtitle: "Intelligent Assistant & ETL Extraction Pipelines",
-                project2_desc: "Conversational assistant built with Python, integrated into Google AI Studio API via advanced prompt engineering techniques. Includes reliable, hourly scheduled data ingestion workflows designed to pull structured mock JSON data, execute ETL transformations, and validate layouts.",
+                project2_desc: "Conversational assistant built with Python, integrated into Google AI Studio API via advanced prompt engineering techniques. Includes data engineering pipelines to extract JSON payloads from external APIs, automated tabular transformation, and schema validation using Python and SQL.",
                 project2_pipeline_title: "Automated Data Ingestion Pipelines",
                 project2_pipeline_desc: "Engineered robust Python scheduler modules to extract raw datasets from real-estate/commercial external REST endpoints, flattening files and running continuous schema validation checks.",
                 project2_side_title: "// IA DIAGNOSTIC REPORT",
@@ -824,17 +765,7 @@
                 certs_c3_desc: "Exhaustive API endpoint routing, JPA continuous Hibernate mappings, transactional controllers, beans validations and DTO wrappers.",
                 certs_completed: "Completed",
                 certs_id: "CREDENTIAL ID",
-                footer_rights: "© 2026 Matheus Barbosa Góes. All rights reserved.",
-                toast_invalid_type_title: "File Type Error",
-                toast_invalid_type_desc: "Only PNG, JPG, JPEG, and WEBP images are supported.",
-                toast_size_limit_title: "Size Limit Exceeded",
-                toast_size_limit_desc: "The selected file exceeds the maximum allowed upload limit of 2MB.",
-                toast_upload_title: "Upload Successful",
-                toast_upload_desc: "Your profile picture has been updated and securely stored in your local session.",
-                toast_reset_title: "Avatar Reset",
-                toast_reset_desc: "The default system profile avatar has been successfully restored.",
-                pfp_change: "Change Photo",
-                hero_photo_click: "(Click to upload)"
+                footer_rights: "© 2026 Matheus Barbosa Góes. All rights reserved."
             },
             fr: {
                 nav_home: "/Accueil",
@@ -901,7 +832,7 @@
                 edu_section_title: "Cursus Scolaire",
                 edu_degree_tag: "DIPLÔME DE TECHNOLOGIE SUPÉRIEURE",
                 edu_degree_title: "Analyse et Développement de Logiciels",
-                edu_completion: "Diplôme attendu: Décembre 2026",
+                edu_completion: "Diplôme attendu: Écembre 2026",
                 edu_score: "Moyenne: 9.78 / 10",
                 edu_honors_title: "Distingue de l'Excellence",
                 edu_honors_desc: "Félicitations consécutives du jury pour d'excellents résultats obtenus en programmation, structures de données et gestion de projets.",
@@ -919,17 +850,7 @@
                 certs_c3_desc: "Création complète d'API RESTful stables, routage complexe, persistance Hibernate ORM, beans validations et objets DTO.",
                 certs_completed: "Complété",
                 certs_id: "ID CREDENTIAL",
-                footer_rights: "© 2026 Matheus Barbosa Góes. Tous droits réservés.",
-                toast_invalid_type_title: "Format Non Valide",
-                toast_invalid_type_desc: "Seuls les formats PNG, JPG, JPEG et WEBP sont acceptés.",
-                toast_size_limit_title: "Fichier Trop Lourd",
-                toast_size_limit_desc: "La taille maximale autorisée pour le profil est limitée à 2 Mo.",
-                toast_upload_title: "Téléchargement Réussi",
-                toast_upload_desc: "Votre nouvelle photo a bien été enregistrée localement pour cette session.",
-                toast_reset_title: "Avatar Réinitialisé",
-                toast_reset_desc: "La photo de profil par défaut a été restaurée avec succès.",
-                pfp_change: "Changer Photo",
-                hero_photo_click: "(Cliquez pour envoyer)"
+                footer_rights: "© 2026 Matheus Barbosa Góes. Tous droits réservés."
             }
         };
 
@@ -1122,14 +1043,13 @@
         lucide.createIcons({ icons: lucide.icons });
     </script>
 
-    <!-- Elegant Toast Alert Container -->
     <div id="toast-banner" class="fixed bottom-6 right-6 z-50 transform translate-y-12 opacity-0 pointer-events-none transition-all duration-350 max-w-sm w-full bg-zinc-950 border border-red-500/35 shadow-[0_4px_25px_rgba(239,68,68,0.15)] rounded-xl p-4 flex items-start gap-3">
         <div id="toast-icon-wrapper" class="h-8 w-8 rounded-lg bg-red-500/10 border border-red-500/20 flex items-center justify-center text-red-500 shrink-0">
             <i id="toast-icon" data-lucide="alert-triangle" class="w-4 h-4"></i>
         </div>
         <div class="flex-1">
-            <h4 id="toast-title" class="text-xs font-mono font-bold text-red-400 uppercase tracking-wider">Erro de Upload</h4>
-            <p id="toast-message" class="text-xs text-zinc-400 mt-1 leading-normal font-sans">O arquivo selecionado excede os limites permitidos.</p>
+            <h4 id="toast-title" class="text-xs font-mono font-bold text-red-400 uppercase tracking-wider">Erro</h4>
+            <p id="toast-message" class="text-xs text-zinc-400 mt-1 leading-normal font-sans">Ocorreu um problema no sistema.</p>
         </div>
         <button id="toast-close" class="text-zinc-500 hover:text-zinc-300 cursor-pointer p-0.5" title="Fechar">
             <i data-lucide="x" class="w-4 h-4"></i>
